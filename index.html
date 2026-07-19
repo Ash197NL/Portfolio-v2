@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#22344e"></rect><text x="50" y="62" font-family="cursive" font-size="34" fill="#f7f1e1" text-anchor="middle">AK</text></svg></template>
+<title>Ashvin Kandiah — geneeskundestudent, redacteur, bijlesdocent &amp; fotograaf</title>
+<meta name="description" content="Portfolio van Ashvin Kandiah: geneeskundestudent aan het Erasmus MC in Rotterdam, freelance schrijver en medisch redacteur (Studenten.com, Scholieren.com, Arts in Spe / Medisch Contact), bijlesdocent voor exacte vakken, Nederlands en Engels, fotograaf en ontwerper.">
+<meta name="keywords" content="freelance schrijver, freelance redacteur, medisch schrijver, medisch redacteur, tekstschrijver, contentschrijver gezondheidszorg, bijlesdocent, bijles wiskunde, bijles scheikunde, bijles natuurkunde, bijles biologie, bijles Nederlands, bijles Engels, bijles vwo, bijles havo, examentraining, bijles aan huis Rotterdam, bijles Oudenbosch, geneeskundestudent Erasmus MC, geneeskundestudent Rotterdam, BLS instructeur, ABCDE-methode, freelance fotograaf, fotografie Rotterdam, grafisch ontwerp, portfolio schrijver Nederland, Ashvin Kandiah">
+<meta name="author" content="Ashvin Kandiah">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ashvin Kandiah — geneeskundestudent, redacteur, bijlesdocent &amp; fotograaf">
+<meta property="og:description" content="Geneeskundestudent aan het Erasmus MC, freelance schrijver en medisch redacteur, bijlesdocent, fotograaf en ontwerper.">
+<meta property="og:image" content="og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2322344e'/%3E%3Ctext x='32' y='42' font-family='cursive' font-size='28' font-weight='bold' fill='%23f7f1e1' text-anchor='middle'%3EAK%3C/text%3E%3C/svg%3E">
+<style>
+html, body { margin: 0; padding: 0; background: #faf6ec; }
+html { scroll-behavior: smooth; }
+body, a, button { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M3 23 L6 16 L20 2 L24 6 L10 20 Z' fill='%23fdfaf1' stroke='%231f3a5f' stroke-width='1.6'/%3E%3Cpath d='M3 23 L6 16 L10 20 Z' fill='%231f3a5f'/%3E%3C/svg%3E") 3 23, auto; }
+a { color: #1f3a5f; } a:hover { color: #b5443c; }
+@keyframes fadeup { from { opacity: 0; transform: translateY(28px); } }
+@keyframes floaty { from { transform: translateY(0); } to { transform: translateY(-9px); } }
+@keyframes twinkle { 0%, 100% { opacity: 0.25; transform: scale(0.9) rotate(0deg); } 50% { opacity: 0.9; transform: scale(1.15) rotate(10deg); } }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes filmroll { to { transform: translateX(-50%); } }
+@keyframes introfan { 0% { opacity: 0; transform: translate(0, 70px) rotate(0deg) scale(0.72); } 10% { opacity: 1; transform: translate(0, 0) rotate(0deg) scale(1); } 26% { transform: translate(-26px, -8px) rotate(-6deg); } 40% { transform: translate(26px, 6px) rotate(6deg); } 52% { transform: translate(-14px, -4px) rotate(-3deg); } 62% { transform: translate(0, 0) rotate(0deg); } 78% { opacity: 1; transform: translate(var(--fx), -24px) rotate(var(--fan)); } 90% { opacity: 1; transform: translate(var(--fx), -30px) rotate(var(--fan)); } 100% { opacity: 0; transform: translate(var(--fx), -58px) rotate(var(--fan)); } }
+@keyframes introfade { 0%, 80% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+@keyframes trailcycle { 0% { stroke-dashoffset: 1; opacity: 1; } 86% { stroke-dashoffset: 0; opacity: 1; } 95% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01s !important; transition-duration: 0.01s !important; } html { scroll-behavior: auto; } }
+</style>
+</helmet>
+
+<div style="font-family: Inter, sans-serif; color: #2c3a4d; background: {{ bg }}; overflow-x: clip;">
+
+  <!-- ===== SCROLL-VOORTGANG ===== -->
+  <div aria-hidden="true" style="position: fixed; top: 0; left: 0; height: 3px; background: #b5443c; width: {{ scrollPct }}; z-index: 60; transition: width 0.1s linear; border-radius: 0 2px 2px 0;"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(250,246,236,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(31,58,95,0.12); display: flex; align-items: center; justify-content: space-between; padding: 8px 34px;">
+    <a href="#top" onClick="{{ goTop }}" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+      <span style="position: relative; width: 32px; height: 32px; flex: none; display: block;">
+        <span style="position: absolute; inset: 0; background: #22344e; border-radius: 8px; display: flex; align-items: center; justify-content: center; font: 700 16px Caveat, cursive; color: #f7f1e1;">AK</span>
+        <img src="logo.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 32px; height: 32px; object-fit: contain;">
+      </span>
+      <span style="font: 700 26px Caveat, cursive; color: #1f3a5f;">Ashvin Kandiah</span>
+    </a>
+    <div style="display: flex; gap: 26px; align-items: center; flex-wrap: wrap;">
+      <a href="#schrijven" style="font: 600 20px Caveat, cursive; color: #1f3a5f; text-decoration: none; border-bottom: 2.5px solid {{ uSchrijven }}; padding-bottom: 1px;" style-hover="color: #b5443c;">schrijven</a>
+      <a href="#lesgeven" style="font: 600 20px Caveat, cursive; color: #1f3a5f; text-decoration: none; border-bottom: 2.5px solid {{ uLesgeven }}; padding-bottom: 1px;" style-hover="color: #b5443c;">lesgeven</a>
+      <a href="#geneeskunde" style="font: 600 20px Caveat, cursive; color: #1f3a5f; text-decoration: none; border-bottom: 2.5px solid {{ uGeneeskunde }}; padding-bottom: 1px;" style-hover="color: #b5443c;">geneeskunde</a>
+      <a href="#fotografie" style="font: 600 20px Caveat, cursive; color: #1f3a5f; text-decoration: none; border-bottom: 2.5px solid {{ uFotografie }}; padding-bottom: 1px;" style-hover="color: #b5443c;">fotografie</a>
+      <a href="#design" style="font: 600 20px Caveat, cursive; color: #1f3a5f; text-decoration: none; border-bottom: 2.5px solid {{ uDesign }}; padding-bottom: 1px;" style-hover="color: #b5443c;">design</a>
+      <a href="#contact" style="font: 600 20px Caveat, cursive; color: #b5443c; text-decoration: none; border-bottom: 2.5px solid {{ uContact }}; padding-bottom: 1px;" style-hover="color: #1f3a5f;">contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== INTRO: kaarten schudden (sneller, geen geluid) ===== -->
+  <sc-if value="{{ showIntro }}" hint-placeholder-val="{{ false }}">
+    <div aria-hidden="true" style="position: fixed; inset: 0; z-index: 100; background: #faf6ec; animation: introfade 1.85s ease forwards; pointer-events: none;">
+      <div style="--fan: -22deg; --fx: -210px; position: absolute; left: 50%; top: 50%; margin: -58px 0 0 -41px; width: 82px; height: 116px; background: #fdfaf1; border: 2px solid #1f3a5f; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 26px; color: #1f3a5f; animation: introfan 1.6s ease 0s forwards; box-shadow: 0 6px 16px rgba(31,58,95,0.15);">♠</div>
+      <div style="--fan: -11deg; --fx: -105px; position: absolute; left: 50%; top: 50%; margin: -58px 0 0 -41px; width: 82px; height: 116px; background: #fdfaf1; border: 2px solid #1f3a5f; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 26px; color: #1f3a5f; animation: introfan 1.6s ease 0.04s forwards; box-shadow: 0 6px 16px rgba(31,58,95,0.15);">♣</div>
+      <div style="--fan: 11deg; --fx: 105px; position: absolute; left: 50%; top: 50%; margin: -58px 0 0 -41px; width: 82px; height: 116px; background: #fdfaf1; border: 2px solid #1f3a5f; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 26px; color: #b5443c; animation: introfan 1.6s ease 0.08s forwards; box-shadow: 0 6px 16px rgba(31,58,95,0.15);">♥</div>
+      <div style="--fan: 22deg; --fx: 210px; position: absolute; left: 50%; top: 50%; margin: -58px 0 0 -41px; width: 82px; height: 116px; background: #fdfaf1; border: 2px solid #1f3a5f; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 26px; color: #b5443c; animation: introfan 1.6s ease 0.12s forwards; box-shadow: 0 6px 16px rgba(31,58,95,0.15);">♦</div>
+      <div style="--fan: 0deg; --fx: 0px; position: absolute; left: 50%; top: 50%; margin: -58px 0 0 -41px; width: 82px; height: 116px; background: #22344e; border: 2px solid #1f3a5f; border-radius: 10px; display: flex; align-items: center; justify-content: center; font: 700 30px Caveat, cursive; color: #f7f1e1; animation: introfan 1.6s ease 0.16s forwards; box-shadow: 0 6px 16px rgba(31,58,95,0.2);">AK</div>
+    </div>
+  </sc-if>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ lbClose }}" style="position: fixed; inset: 0; z-index: 90; background: rgba(20,30,45,0.85); display: flex; align-items: center; justify-content: center; gap: 24px; padding: 30px; box-sizing: border-box;">
+      <button onClick="{{ lbPrev }}" aria-label="Vorige foto" style="font: 700 30px Caveat, cursive; color: #f7f1e1; background: none; border: 1.5px dashed rgba(247,241,225,0.55); border-radius: 50%; width: 56px; height: 56px; flex: none; cursor: pointer;" style-hover="border-color: #f7f1e1; background: rgba(247,241,225,0.1);">←</button>
+      <div onClick="{{ lbStop }}" style="background: #fdfaf1; padding: 16px 16px 12px; box-shadow: 0 24px 70px rgba(0,0,0,0.5); transform: rotate(-1deg); display: flex; flex-direction: column; gap: 10px; max-width: min(520px, 70vw);">
+        <div style="width: min(460px, 62vw); height: min(66vh, 560px); position: relative; background: #d8d4c8; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+          <div style="font: 600 13px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 12px;">{{ lbSrc }}</div>{{ lbImg }}
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px;">
+          <div style="font: 600 26px Caveat, cursive; color: #1f3a5f;">{{ lbCap }}</div>
+          <div style="font: 500 12px 'Courier New', monospace; color: #8a8272;">{{ lbNum }}</div>
+        </div>
+      </div>
+      <button onClick="{{ lbNext }}" aria-label="Volgende foto" style="font: 700 30px Caveat, cursive; color: #f7f1e1; background: none; border: 1.5px dashed rgba(247,241,225,0.55); border-radius: 50%; width: 56px; height: 56px; flex: none; cursor: pointer;" style-hover="border-color: #f7f1e1; background: rgba(247,241,225,0.1);">→</button>
+      <button onClick="{{ lbClose }}" aria-label="Sluiten" style="position: absolute; top: 24px; right: 30px; font: 600 22px Caveat, cursive; color: #f7f1e1; background: none; border: 1.5px dashed rgba(247,241,225,0.55); border-radius: 999px; padding: 6px 18px; cursor: pointer;" style-hover="border-color: #f7f1e1; background: rgba(247,241,225,0.1);">sluiten ✕</button>
+    </div>
+  </sc-if>
+
+  <!-- ===== HERO: PASPOORT (scroll-gedreven) ===== -->
+  <section id="top" data-screen-label="Hero paspoort" style="height: {{ heroH }}; position: relative;">
+    <div style="position: sticky; top: 0; height: 100vh; display: flex; align-items: center; justify-content: center; gap: 56px; flex-wrap: wrap; padding: 74px 40px 36px; box-sizing: border-box; background-image: radial-gradient(rgba(31,58,95,0.055) 1.2px, transparent 1.2px); background-size: 28px 28px;">
+      <div style="position: absolute; top: 13%; left: 5%; font-size: 34px; color: #b5443c; animation: twinkle 3.4s ease-in-out infinite;" aria-hidden="true">✦</div>
+      <div style="position: absolute; top: 24%; right: 7%; font-size: 24px; color: #5a7d5a; animation: twinkle 4.2s ease-in-out 1.1s infinite;" aria-hidden="true">✦</div>
+      <div style="position: absolute; bottom: 17%; left: 9%; font-size: 28px; color: #1f3a5f; opacity: 0.5; animation: floaty 3.8s ease-in-out infinite alternate;" aria-hidden="true">✚</div>
+      <div style="position: absolute; top: 11%; right: 25%; font-size: 26px; color: #1f3a5f; opacity: 0.45; animation: twinkle 5s ease-in-out 2s infinite;" aria-hidden="true">✎</div>
+      <div style="position: absolute; bottom: 10%; right: 30%; font-size: 22px; color: #5a7d5a; opacity: 0.5; animation: floaty 5s ease-in-out 1.4s infinite alternate;" aria-hidden="true">✦</div>
+      <svg aria-hidden="true" style="position: absolute; top: 16%; left: 20%; opacity: 0.5; animation: floaty 4.6s ease-in-out infinite alternate;" width="64" height="34" viewBox="0 0 64 34" fill="none" stroke="#5a7d5a" stroke-width="2" stroke-linecap="round"><path d="M4 26 Q18 6 34 18 T60 12"></path><path d="M60 12 L50 10 M60 12 L54 20"></path></svg>
+      <svg aria-hidden="true" style="position: absolute; bottom: 14%; left: 26%; opacity: 0.45; animation: floaty 5.4s ease-in-out 0.8s infinite alternate;" width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#b5443c" stroke-width="2" stroke-linecap="round"><circle cx="24" cy="24" r="15" stroke-dasharray="4 7"></circle><circle cx="24" cy="24" r="4"></circle></svg>
+      <div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; overflow: hidden;">
+        <svg width="100%" height="100%" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" fill="none" style="display: block;">
+          <defs>
+            <mask id="vliegroute-mask">
+              <path d="M -80 460 C 120 160, 400 100, 470 340 C 510 500, 330 560, 320 420 C 310 280, 540 200, 740 320 C 930 430, 880 640, 1070 570 C 1250 505, 1170 260, 1360 210 C 1510 172, 1570 330, 1720 250" stroke="#fff" stroke-width="10" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="animation: trailcycle 15s linear 1.2s infinite;"></path>
+            </mask>
+          </defs>
+          <path d="M -80 460 C 120 160, 400 100, 470 340 C 510 500, 330 560, 320 420 C 310 280, 540 200, 740 320 C 930 430, 880 640, 1070 570 C 1250 505, 1170 260, 1360 210 C 1510 172, 1570 330, 1720 250" stroke="#1f3a5f" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 14" opacity="0.55" mask="url(#vliegroute-mask)"></path>
+          <g opacity="0">
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.85;0.87;1" dur="15s" begin="1.2s" repeatCount="indefinite"></animate>
+            <g transform="translate(-33, -13)">
+              <svg width="66" height="46" viewBox="0 0 66 46" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" overflow="visible"><path d="M63 10 L3 20 L26 27 Z" fill="#fdfaf1"></path><path d="M63 10 L26 27 L30 43 L38 30 Z" fill="#e8e0cc"></path><path d="M63 10 L38 30" stroke-width="1.5"></path><path d="M63 10 L26 27" stroke-width="1.5"></path></svg>
+            </g>
+            <animateMotion dur="15s" begin="1.2s" keyPoints="0;0.85;0.85" keyTimes="0;0.85;1" calcMode="linear" repeatCount="indefinite" rotate="auto" path="M -80 460 C 120 160, 400 100, 470 340 C 510 500, 330 560, 320 420 C 310 280, 540 200, 740 320 C 930 430, 880 640, 1070 570 C 1250 505, 1170 260, 1360 210 C 1510 172, 1570 330, 1720 250"></animateMotion>
+          </g>
+        </svg>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 430px; position: relative;">
+        <svg width="120" height="14" viewBox="0 0 120 14" fill="none" stroke="#5a7d5a" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="opacity: 0.7;"><path d="M3 9 Q20 4 40 8 T80 7 T117 8"></path></svg>
+        <h1 style="font: 400 26px/1.2 Inter, sans-serif; color: #2c3a4d; margin: 0;">Hallo, ik ben</h1>
+        <div style="font: 700 68px/1.04 Inter, sans-serif; color: #1f3a5f; letter-spacing: -1.5px;">Ashvin Kandiah<span style="color: #b5443c;">.</span></div>
+        <div style="font: 600 27px/1.25 Caveat, cursive; color: #b5443c; transform: {{ rotTag }};">"The important thing is not to stop questioning." <span style="font-size: 19px; color: #8a8272;">— Albert Einstein</span></div>
+        <p style="font: 400 15.5px/1.65 Inter, sans-serif; color: #2c3a4d; margin: 8px 0 0;">Geneeskundestudent, redacteur en bijlesdocent. Gedreven door nieuwsgierigheid naar hoe de wereld om ons heen werkt, verdiep ik mij continu in nieuwe onderwerpen en deel ik graag de kennis die ik onderweg opdoe met anderen.</p>
+        <div style="font: 600 22px Caveat, cursive; color: #1f3a5f; opacity: {{ scrollHintOpacity }}; transition: opacity 0.4s ease; margin-top: 10px;">scroll om het paspoort te openen ↓</div>
+      </div>
+
+      <!-- paspoort -->
+      <div style="width: 740px; max-width: 92vw; height: 500px; position: relative; perspective: 1900px; flex: none;">
+        <div style="position: absolute; left: 50%; top: 0; width: 370px; height: 500px; background: #f7f1e1; border-radius: 4px 14px 14px 4px; box-shadow: 0 10px 30px rgba(31,58,95,0.14); padding: 20px 22px 58px; box-sizing: border-box; overflow: hidden;">
+          <div style="position: absolute; inset: 0; background: repeating-linear-gradient(50deg, rgba(31,58,95,0.028) 0 1.5px, transparent 1.5px 9px), repeating-linear-gradient(-50deg, rgba(90,125,90,0.03) 0 1.5px, transparent 1.5px 11px); pointer-events: none;"></div>
+          <div style="position: absolute; left: 0; top: 0; bottom: 0; width: 22px; background: linear-gradient(90deg, rgba(31,58,95,0.14), rgba(31,58,95,0)); border-radius: 4px 0 0 4px;"></div>
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-18deg); font: 700 190px Caveat, cursive; color: rgba(31,58,95,0.05); pointer-events: none;" aria-hidden="true">AK</div>
+          <div style="position: relative; display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid rgba(31,58,95,0.35); padding-bottom: 6px;">
+            <div style="font: 700 10px Inter, sans-serif; letter-spacing: 2.5px; color: #1f3a5f;">PASPOORT · PASSPORT</div>
+            <div style="font: 700 10px Inter, sans-serif; letter-spacing: 1.5px; color: #b5443c;">NLD</div>
+          </div>
+          <div style="position: relative; display: flex; gap: 16px; margin-top: 12px;">
+            <div style="flex: none; display: flex; flex-direction: column; gap: 5px; align-items: center;">
+              <div style="width: 100px; height: 126px; border: 1.5px solid #1f3a5f; border-radius: 6px; padding: 4px; box-sizing: border-box; background: #fdfaf1;">
+                <span style="position: relative; display: block; width: 100%; height: 100%; background: #dcd8cc;">
+                  <span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 600 9px 'Courier New', monospace; color: #6f6a5c; text-align: center;">fotos/pasfoto.jpg</span>
+                  <img src="fotos/pasfoto.jpg" alt="Pasfoto van Ashvin Kandiah" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 4px;">
+                </span>
+              </div>
+              <div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.5px; color: #8a8272;">2026 · NL</div>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px; min-width: 0; flex: 1;">
+              <div><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">NAAM / SURNAME</div><div style="font: 700 21px Caveat, cursive; color: #1f3a5f; line-height: 1.05;">Ashvin Kandiah</div></div>
+              <div style="display: flex; gap: 14px;">
+                <div style="flex: 1;"><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">NATIONALITEIT</div><div style="font: 500 11px Inter, sans-serif; color: #2c3a4d;">Nederlandse</div></div>
+                <div style="flex: 1;"><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">DOCUMENTNR.</div><div style="font: 500 11px Inter, sans-serif; color: #2c3a4d;">AK1907</div></div>
+              </div>
+              <div><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">GEVESTIGD IN / RESIDENCE</div><div style="font: 500 11px Inter, sans-serif; color: #2c3a4d; line-height: 1.4;">Noord-Brabant - Actief in Rotterdam en Breda omgeving</div></div>
+              <div style="display: flex; gap: 14px;">
+                <div style="flex: 1;"><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">Geboortedatum</div><div style="font: 500 11px Inter, sans-serif; color: #2c3a4d;">19-07-2007</div></div>
+                <div style="flex: 1;"><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">GELDIG TOT</div><div style="font: 500 11px Inter, sans-serif; color: #2c3a4d;">onbepaald</div></div>
+              </div>
+            </div>
+          </div>
+          <div style="position: relative; display: flex; flex-direction: column; gap: 7px; margin-top: 9px;">
+            <div><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">ROLLEN / OCCUPATIONS</div><div style="font: 500 11.5px Inter, sans-serif; color: #2c3a4d;">Geneeskundestudent · Redacteur · Bijlesdocent</div></div>
+            <div style="display: flex; gap: 14px;">
+              <div style="flex: 1;"><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">TALEN</div><div style="font: 500 10.5px Inter, sans-serif; color: #2c3a4d;">Nederlands · Engels ·&nbsp;Tamil</div></div>
+              <div style="flex: 1;"><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">HOBBY'S</div><div style="font: 500 10.5px Inter, sans-serif; color: #2c3a4d;">Fotografie · Lezen ·&nbsp;Sporten</div></div>
+            </div>
+            <div><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">WERKGEVERS</div><div style="font: 500 10.5px Inter, sans-serif; color: #2c3a4d; width: 317px; height: 28px">Studenten.com · Arts in Spe ·&nbsp; Acıbadem IMC · Erasmus MC ·&nbsp; Bijles aan Huis ·</div></div>
+            <div style="display: flex; gap: 14px; align-items: flex-end;">
+              <div style="flex: 1;"><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.6px; color: #8a8272;">OPLEIDING</div><div style="font: 500 10.5px Inter, sans-serif; color: #2c3a4d; line-height: 1.35;">Bachelor Geneeskunde,<br>Erasmus Universiteit Rotterdam</div></div>
+              <div style="flex: none; display: flex; align-items: flex-end; gap: 10px; padding-right: 4px;">
+                <div style="text-align: center;"><div style="font: 700 22px Caveat, cursive; color: #1f3a5f; transform: rotate(-4deg); border-bottom: 1px solid rgba(31,58,95,0.4); padding: 0 6px 1px;">Ashvin</div><div style="font: 600 7px Inter, sans-serif; letter-spacing: 1.3px; color: #8a8272; margin-top: 2px;">HANDTEKENING</div></div>
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;" aria-hidden="true"><div style="width: 54px; height: 20px; background: repeating-linear-gradient(90deg, #1f3a5f 0 1.5px, transparent 1.5px 3px, #1f3a5f 3px 5.5px, transparent 5.5px 7px, #1f3a5f 7px 8px, transparent 8px 11px); opacity: 0.75;"></div><div style="font: 500 7px 'Courier New', monospace; color: #8a8272;">AK-0126-NL</div></div>
+              </div>
+            </div>
+          </div>
+          <div style="position: absolute; left: 24px; right: 20px; bottom: 14px; border-top: 1.5px dashed rgba(31,58,95,0.3); padding-top: 8px; font-family: 'Courier New', monospace; font-size: 10.5px; letter-spacing: 1px; color: rgba(31,58,95,0.65); white-space: nowrap; overflow: hidden;">P&lt;NLD&lt;KANDIAH&lt;&lt;ASHVIN&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>AK1907&lt;&lt;SCHRIJVER&lt;BIJLESDOCENT&lt;&lt;INSTRUCTEUR&lt;&lt;&lt;&lt;</div>
+        </div>
+        <div style="position: absolute; left: 50%; top: 0; width: 370px; height: 500px; transform-origin: left center; transform-style: preserve-3d; transform: {{ coverTransform }}; will-change: transform;">
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; background: #22344e; border-radius: 4px 14px 14px 4px; box-shadow: 0 12px 34px rgba(34,52,78,0.3); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px;">
+            <div style="position: absolute; inset: 0; border-radius: 4px 14px 14px 4px; background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctext x='16' y='24' font-family='Georgia, serif' font-size='15' font-style='italic' fill='%23f7f1e1' opacity='0.09'%3EAK%3C/text%3E%3Ctext x='44' y='54' font-family='Georgia, serif' font-size='15' font-style='italic' fill='%23f7f1e1' opacity='0.07'%3EAK%3C/text%3E%3C/svg%3E&quot;); pointer-events: none;" aria-hidden="true"></div>
+            <div style="position: absolute; inset: 15px; border: 1.5px dashed rgba(247,241,225,0.4); border-radius: 235px 18px 225px 16px / 16px 225px 18px 235px; pointer-events: none;"></div>
+            <div style="font: 600 13px Inter, sans-serif; letter-spacing: 6px; color: #f7f1e1;">PASPOORT</div>
+            <div style="font-size: 26px; color: #f7f1e1;">✦ ✚ ✎ ✦</div>
+            <div style="font: 700 36px Caveat, cursive; color: #f7f1e1; transform: rotate(-2deg);">Ashvin Kandiah</div>
+            <div style="font: 500 9.5px Inter, sans-serif; letter-spacing: 2.5px; color: rgba(247,241,225,0.7);">GENEESKUNDE · SCHRIJVEN · LESGEVEN</div>
+          </div>
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(180deg); background: #f7f1e1; border-radius: 14px 4px 4px 14px; box-shadow: 0 10px 30px rgba(31,58,95,0.14); overflow: hidden;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(50deg, rgba(31,58,95,0.028) 0 1.5px, transparent 1.5px 9px), repeating-linear-gradient(-50deg, rgba(90,125,90,0.03) 0 1.5px, transparent 1.5px 11px); pointer-events: none;"><div style="position: absolute; top: 296px; transform: rotate(12deg); opacity: 0.45; border: 2px solid #5a7d5a; border-radius: 50%; width: 142px; height: 69px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 2px; color: #5a7d5a; box-sizing: border-box; padding: 10px; left: 25px"><div style="font: 700 9px Inter, sans-serif; letter-spacing: 1.2px;">HONOURS</div><div style="font: 500 7px Inter, sans-serif; letter-spacing: 0.8px;">QUIRIDO COLLEGE</div><div style="font-size: 10px;">✦</div></div><div style="position: absolute; left: 230px; transform: rotate(-6deg); opacity: 0.42; border: 2px solid #5a7d5a; border-radius: 50%; width: 93px; height: 51px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #5a7d5a; box-sizing: border-box; top: 383px"><div style="font: 700 9px Inter, sans-serif; letter-spacing: 1.2px;">ROTTERDAM ✈</div></div><div style="position: absolute; top: 175px; left: 187px; transform: rotate(-14deg); opacity: 0.42; border: 2px dashed #b5443c; border-radius: 6px; color: #b5443c; padding: 9px 13px; text-align: center"><div style="font: 700 9px Inter, sans-serif; letter-spacing: 1.5px;">ACUTE ZORG</div><div style="font: 500 7px Inter, sans-serif; letter-spacing: 1px; margin-top: 2px;">INSTRUCTEUR · BLS</div></div></div>
+            <div style="position: absolute; right: 0; top: 0; bottom: 0; width: 22px; background: linear-gradient(-90deg, rgba(31,58,95,0.14), rgba(31,58,95,0));"></div>
+            <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(14deg); font: 700 190px Caveat, cursive; color: rgba(31,58,95,0.05); pointer-events: none;" aria-hidden="true">AK</div>
+            <div style="position: absolute; top: 16px; left: 24px; right: 30px; display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid rgba(31,58,95,0.35); padding-bottom: 5px;"><div style="font: 700 10px Inter, sans-serif; letter-spacing: 2.5px; color: #1f3a5f;">VISA · ROLLEN</div><div style="font: 600 8px Inter, sans-serif; letter-spacing: 1.5px; color: #8a8272;">PAGINA 04</div></div>
+            <div style="position: absolute; top: 218px; left: 26px; transform: rotate(6deg); opacity: 0.5; border: 1.5px solid #5a7d5a; border-radius: 4px; color: #5a7d5a; padding: 5px 9px; text-align: center;" aria-hidden="true"><div style="font: 700 8px Inter, sans-serif; letter-spacing: 1.2px; width: 125px; height: 27px">Ontwerp en vormgeving: van logo's tot websites</div></div>
+            <div style="position: absolute; bottom: 30px; right: 34px; transform: rotate(-5deg); opacity: 0.45; border: 1.5px dashed #b5443c; border-radius: 4px; color: #b5443c; padding: 5px 9px; text-align: center;" aria-hidden="true"><div style="font: 700 8px Inter, sans-serif; letter-spacing: 1.2px;">FOTOGRAFIE</div></div>
+            
+            <div style="position: absolute; bottom: 118px; right: -20px; transform: rotate(8deg); opacity: 0.44; border: 2px solid #1f3a5f; border-radius: 50% 46% 52% 48%; color: #1f3a5f; padding: 12px 16px; text-align: center;"><div style="font: 700 9px Inter, sans-serif; letter-spacing: 1.2px; font-weight: 700">C1 · CAMBRIDGE</div><div style="font: 500 7px Inter, sans-serif; letter-spacing: 0.8px; margin-top: 2px;">ENGLISH ADVANCED</div></div>
+            <div style="position: absolute; top: 48px; left: 22px; transform: rotate(-7deg); transition: transform 0.25s ease;" style-hover="transform: rotate(-7deg) scale(1.09);"><div style="opacity: {{ st1o }}; transform: scale({{ st1s }}); transition: opacity 0.3s ease-out, transform 0.3s ease-out; border: 3px double #1f3a5f; border-radius: 50%; width: 152px; height: 152px; color: #1f3a5f; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 3px; padding: 16px; box-sizing: border-box;"><div style="font: 500 7px Inter, sans-serif; letter-spacing: 1.5px;">★ TOEGANG VERLEEND ★</div><div style="font: 700 11px Inter, sans-serif; letter-spacing: 1.4px;">GENEESKUNDE­STUDENT</div><div style="font: 500 8px Inter, sans-serif; letter-spacing: 1px;">ERASMUS MC · ROTTERDAM</div></div></div>
+            <div style="position: absolute; top: 82px; right: 30px; transform: rotate(6deg); transition: transform 0.25s ease;" style-hover="transform: rotate(6deg) scale(1.09);"><div style="opacity: {{ st2o }}; transform: scale({{ st2s }}); transition: opacity 0.3s ease-out, transform 0.3s ease-out; border: 2.5px solid #b5443c; border-radius: 4px; color: #b5443c; padding: 11px 15px; text-align: center;"><div style="font: 500 7px Inter, sans-serif; letter-spacing: 1.5px; border-bottom: 1px solid rgba(181,68,60,0.5); padding-bottom: 3px; margin-bottom: 4px;">WERKVISUM · NL</div><div style="font: 700 12px Inter, sans-serif; letter-spacing: 2px;">REDACTEUR</div><div style="font: 500 8.5px Inter, sans-serif; letter-spacing: 1px; margin-top: 3px;">STUDENTEN.COM ✎</div></div></div>
+            <div style="position: absolute; top: 250px; right: 40px; transform: rotate(-4deg); transition: transform 0.25s ease;" style-hover="transform: rotate(-4deg) scale(1.09);"><div style="opacity: {{ st3o }}; transform: scale({{ st3s }}); transition: opacity 0.3s ease-out, transform 0.3s ease-out; border: 2.5px dashed #5a7d5a; border-radius: 12px; color: #5a7d5a; padding: 12px 17px; text-align: center;"><div style="font: 500 7px Inter, sans-serif; letter-spacing: 1.5px;">— PUBLICATIEVISUM —</div><div style="font: 700 12px Inter, sans-serif; letter-spacing: 2px; margin-top: 3px;">SCHRIJVER</div><div style="font: 500 8.5px Inter, sans-serif; letter-spacing: 1px; margin-top: 3px;">ARTS IN SPE ✦</div></div></div>
+            <div style="position: absolute; bottom: 44px; left: 34px; transform: rotate(3deg); transition: transform 0.25s ease;" style-hover="transform: rotate(3deg) scale(1.09);"><div style="opacity: {{ st4o }}; transform: scale({{ st4s }}); transition: opacity 0.3s ease-out, transform 0.3s ease-out; border: 3px double #1f3a5f; border-radius: 46%; color: #1f3a5f; padding: 14px 22px; text-align: center;"><div style="font: 500 7px Inter, sans-serif; letter-spacing: 1.5px;">★ VERLENGD ★</div><div style="font: 700 12px Inter, sans-serif; letter-spacing: 2px; margin-top: 2px;">BIJLESDOCENT</div><div style="font: 500 8.5px Inter, sans-serif; letter-spacing: 1px; margin-top: 3px;">SINDS 2021&nbsp;</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPEELKAARTEN ===== -->
+  <section id="kaarten" data-screen-label="Speelkaarten navigatie" ref="{{ cardsRef }}" style="padding: 56px 40px 46px; display: flex; flex-direction: column; align-items: center; gap: 26px; position: relative; overflow: hidden;">
+    <div aria-hidden="true" style="position: absolute; top: 40px; left: 8%; font-size: 26px; color: #1f3a5f; opacity: 0.35; animation: twinkle 4.8s ease-in-out infinite;">♠</div>
+    <div aria-hidden="true" style="position: absolute; top: 90px; right: 7%; font-size: 24px; color: #b5443c; opacity: 0.4; animation: floaty 4.2s ease-in-out infinite alternate;">♥</div>
+    <div aria-hidden="true" style="position: absolute; bottom: 44px; left: 12%; font-size: 22px; color: #b5443c; opacity: 0.35; animation: floaty 5s ease-in-out 1s infinite alternate;">♦</div>
+    <div aria-hidden="true" style="position: absolute; bottom: 80px; right: 11%; font-size: 24px; color: #1f3a5f; opacity: 0.35; animation: twinkle 5.6s ease-in-out 2s infinite;">♣</div>
+    <h2 style="font: 700 44px Caveat, cursive; color: #1f3a5f; margin: 0; transform: {{ rotKop }};">Wat heb ik in de kaarten?</h2>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+      <a href="#schrijven" aria-label="Naar sectie schrijven" onMouseEnter="{{ hovIn1 }}" onMouseLeave="{{ hovOut }}" style="text-decoration: none; width: 152px; height: 214px; position: relative; transform: {{ card1T }}; opacity: {{ cardsO }}; transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) 0.03s, opacity 0.4s ease 0.03s; perspective: 900px; display: block; cursor: pointer;" style-hover="transform: translateY(-12px) rotate(-2deg);">
+        <div style="position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 0.7s cubic-bezier(0.35, 0.15, 0.25, 1); transform: {{ flip1 }};">
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; background: #fdfaf1; border: 2.2px solid #1f3a5f; border-radius: 235px 18px 225px 16px / 16px 225px 18px 235px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(31,58,95,0.03) 0 1.5px, transparent 1.5px 10px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 6px; border: 1px solid rgba(31,58,95,0.3); border-radius: 225px 14px 215px 12px / 12px 215px 14px 225px; pointer-events: none;"></div>
+            <div style="position: absolute; top: 12px; left: 15px; color: #1f3a5f; text-align: center; line-height: 1.05;"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♠</div></div>
+            <div style="position: absolute; bottom: 12px; right: 15px; color: #1f3a5f; text-align: center; line-height: 1.05; transform: rotate(180deg);"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♠</div></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 7px;">
+              <img src="illustraties/kaart-schrijven-voorkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linecap="round" role="img" aria-label="Handgetekende pen"><path d="M14 34 L34 12"></path><path d="M34 12 L39 17"></path><path d="M14 34 L11 42 L19 39"></path><path d="M9 45 Q24 41 40 45"></path></svg>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 1px;"><div style="font: 600 22px Caveat, cursive; color: #1f3a5f;">schrijven</div><svg width="56" height="8" viewBox="0 0 64 10" fill="none" stroke="#1f3a5f" stroke-width="1.8" stroke-linecap="round"><path d="M3 6 Q16 2 32 6 T61 5"></path></svg></div>
+            </div>
+          </div>
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(180deg); background: #22344e; border: 2.2px solid #1f3a5f; border-radius: 235px 18px 225px 16px / 16px 225px 18px 235px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(247,241,225,0.07) 0 2px, transparent 2px 11px), repeating-linear-gradient(-45deg, rgba(247,241,225,0.05) 0 2px, transparent 2px 13px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 8px; border: 1.5px dashed rgba(247,241,225,0.45); border-radius: 225px 14px 215px 12px / 12px 215px 14px 225px; pointer-events: none;"></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><div style="font: 700 42px Caveat, cursive; color: #f7f1e1;">AK</div><div style="font-size: 18px; color: #f7f1e1;">♠</div><div style="font: 600 17px Caveat, cursive; color: rgba(247,241,225,0.85);">naar schrijven →</div></div><img src="illustraties/kaart-schrijven-achterkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;">
+          </div>
+        </div>
+      </a>
+      <a href="#lesgeven" aria-label="Naar sectie lesgeven" onMouseEnter="{{ hovIn2 }}" onMouseLeave="{{ hovOut }}" style="text-decoration: none; width: 152px; height: 214px; position: relative; transform: {{ card2T }}; opacity: {{ cardsO }}; transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) 0.09s, opacity 0.4s ease 0.09s; perspective: 900px; display: block; cursor: pointer;" style-hover="transform: translateY(-12px) rotate(1.5deg);">
+        <div style="position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 0.7s cubic-bezier(0.35, 0.15, 0.25, 1); transform: {{ flip2 }};">
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; background: #fdfaf1; border: 2.2px solid #1f3a5f; border-radius: 16px 225px 18px 235px / 235px 16px 225px 18px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(31,58,95,0.03) 0 1.5px, transparent 1.5px 10px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 6px; border: 1px solid rgba(31,58,95,0.3); border-radius: 12px 215px 14px 225px / 225px 12px 215px 14px; pointer-events: none;"></div>
+            <div style="position: absolute; top: 12px; left: 15px; color: #1f3a5f; text-align: center; line-height: 1.05;"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♣</div></div>
+            <div style="position: absolute; bottom: 12px; right: 15px; color: #1f3a5f; text-align: center; line-height: 1.05; transform: rotate(180deg);"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♣</div></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 7px;">
+              <img src="illustraties/kaart-lesgeven-voorkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linecap="round" role="img" aria-label="Handgetekend schoolbord"><rect x="8" y="10" width="32" height="22" rx="2"></rect><path d="M14 40 L18 32 M34 40 L30 32"></path><path d="M13 18 Q20 15 26 18 T38 18" stroke-width="1.6"></path><path d="M13 25 Q19 22 25 25" stroke-width="1.6"></path></svg>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 1px;"><div style="font: 600 22px Caveat, cursive; color: #1f3a5f;">lesgeven</div><svg width="56" height="8" viewBox="0 0 64 10" fill="none" stroke="#1f3a5f" stroke-width="1.8" stroke-linecap="round"><path d="M3 5 Q18 8 34 4 T61 6"></path></svg></div>
+            </div>
+          </div>
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(180deg); background: #22344e; border: 2.2px solid #1f3a5f; border-radius: 16px 225px 18px 235px / 235px 16px 225px 18px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(247,241,225,0.07) 0 2px, transparent 2px 11px), repeating-linear-gradient(-45deg, rgba(247,241,225,0.05) 0 2px, transparent 2px 13px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 8px; border: 1.5px dashed rgba(247,241,225,0.45); border-radius: 12px 215px 14px 225px / 225px 12px 215px 14px; pointer-events: none;"></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><div style="font: 700 42px Caveat, cursive; color: #f7f1e1;">AK</div><div style="font-size: 18px; color: #f7f1e1;">♣</div><div style="font: 600 17px Caveat, cursive; color: rgba(247,241,225,0.85);">naar lesgeven →</div></div><img src="illustraties/kaart-lesgeven-achterkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;">
+          </div>
+        </div>
+      </a>
+      <a href="#geneeskunde" aria-label="Naar sectie geneeskunde" onMouseEnter="{{ hovIn3 }}" onMouseLeave="{{ hovOut }}" style="text-decoration: none; width: 152px; height: 214px; position: relative; transform: {{ card3T }}; opacity: {{ cardsO }}; transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) 0.15s, opacity 0.4s ease 0.15s; perspective: 900px; display: block; cursor: pointer;" style-hover="transform: translateY(-18px) rotate(1deg);">
+        <div style="position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 0.7s cubic-bezier(0.35, 0.15, 0.25, 1); transform: {{ flip3 }};">
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; background: #fdfaf1; border: 2.6px solid #1f3a5f; border-radius: 225px 16px 235px 18px / 18px 235px 16px 225px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(31,58,95,0.03) 0 1.5px, transparent 1.5px 10px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 6px; border: 1px solid rgba(31,58,95,0.3); border-radius: 215px 12px 225px 14px / 14px 225px 12px 215px; pointer-events: none;"></div>
+            <div style="position: absolute; top: 12px; left: 15px; color: #b5443c; font: 700 10px Inter, sans-serif; letter-spacing: 1px; writing-mode: vertical-rl; text-orientation: upright;">JOKER</div>
+            <div style="position: absolute; bottom: 12px; right: 15px; color: #b5443c; font: 700 10px Inter, sans-serif; letter-spacing: 1px; writing-mode: vertical-rl; text-orientation: upright; transform: rotate(180deg);">JOKER</div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 3px;">
+          <img src="illustraties/kaart-geneeskunde-voorkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;"><svg width="56" height="76" viewBox="0 0 80 112" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Joker met doktersjas en stethoscoop">
+            <path d="M29 34 Q28 26 22 19"></path><circle cx="21" cy="17" r="3" fill="#b5443c" stroke="none"></circle>
+            <path d="M40 31 Q40 22 40 13"></path><circle cx="40" cy="11" r="3" fill="#5a7d5a" stroke="none"></circle>
+            <path d="M51 34 Q52 26 58 19"></path><circle cx="59" cy="17" r="3" fill="#b5443c" stroke="none"></circle>
+            <path d="M29 34 Q40 28 51 34" fill="#fdfaf1"></path>
+            <path d="M28 37 Q40 32 52 37" stroke="#b5443c" stroke-width="2"></path>
+            <circle cx="40" cy="48" r="12"></circle>
+            <circle cx="36" cy="46" r="1.3" fill="#1f3a5f" stroke="none"></circle><circle cx="44" cy="46" r="1.3" fill="#1f3a5f" stroke="none"></circle>
+            <path d="M35 52 Q40 56 45 52"></path>
+            <path d="M28 66 L36 61 L40 68 L44 61 L52 66"></path>
+            <path d="M28 66 Q23 86 26 107"></path><path d="M52 66 Q57 86 54 107"></path>
+            <path d="M36 68 L34 107 M44 68 L46 107"></path>
+            <path d="M28 90 L33 90 M52 90 L47 90" stroke-width="1.6"></path>
+            <path d="M34 63 Q30 74 33 84 Q35 90 40 90 Q45 90 47 84 Q50 74 46 63" stroke="#b5443c" stroke-width="2.3" fill="none"></path>
+            <path d="M40 90 L40 96" stroke="#b5443c" stroke-width="2.3"></path>
+            <circle cx="40" cy="101" r="4.5" stroke="#b5443c" stroke-width="2.3"></circle><circle cx="40" cy="101" r="1.6" fill="#b5443c" stroke="none"></circle>
+          </svg>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 1px;"><div style="font: 600 20px Caveat, cursive; color: #1f3a5f;">geneeskunde</div><svg width="56" height="8" viewBox="0 0 64 10" fill="none" stroke="#b5443c" stroke-width="1.8" stroke-linecap="round"><path d="M3 6 Q16 3 32 6 T61 4"></path></svg></div>
+            </div>
+          </div>
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(180deg); background: #22344e; border: 2.6px solid #1f3a5f; border-radius: 225px 16px 235px 18px / 18px 235px 16px 225px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(247,241,225,0.07) 0 2px, transparent 2px 11px), repeating-linear-gradient(-45deg, rgba(247,241,225,0.05) 0 2px, transparent 2px 13px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 8px; border: 1.5px dashed rgba(247,241,225,0.45); border-radius: 215px 12px 225px 14px / 14px 225px 12px 215px; pointer-events: none;"></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><div style="font: 700 42px Caveat, cursive; color: #f7f1e1;">AK</div><div style="font-size: 17px; color: #d98e86;">✚</div><div style="font: 600 17px Caveat, cursive; color: rgba(247,241,225,0.85);">naar geneeskunde →</div></div><img src="illustraties/kaart-geneeskunde-achterkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;">
+          </div>
+        </div>
+      </a>
+      <a href="#fotografie" aria-label="Naar sectie fotografie" onMouseEnter="{{ hovIn4 }}" onMouseLeave="{{ hovOut }}" style="text-decoration: none; width: 152px; height: 214px; position: relative; transform: {{ card4T }}; opacity: {{ cardsO }}; transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) 0.21s, opacity 0.4s ease 0.21s; perspective: 900px; display: block; cursor: pointer;" style-hover="transform: translateY(-12px) rotate(2deg);">
+        <div style="position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 0.7s cubic-bezier(0.35, 0.15, 0.25, 1); transform: {{ flip4 }};">
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; background: #fdfaf1; border: 2.2px solid #1f3a5f; border-radius: 18px 235px 16px 225px / 225px 18px 235px 16px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(31,58,95,0.03) 0 1.5px, transparent 1.5px 10px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 6px; border: 1px solid rgba(31,58,95,0.3); border-radius: 14px 225px 12px 215px / 215px 14px 225px 12px; pointer-events: none;"></div>
+            <div style="position: absolute; top: 12px; left: 15px; color: #b5443c; text-align: center; line-height: 1.05;"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♥</div></div>
+            <div style="position: absolute; bottom: 12px; right: 15px; color: #b5443c; text-align: center; line-height: 1.05; transform: rotate(180deg);"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♥</div></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 7px;">
+              <img src="illustraties/kaart-fotografie-voorkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linecap="round" role="img" aria-label="Handgetekende camera"><rect x="7" y="14" width="34" height="24" rx="4"></rect><path d="M18 14 L20 9 L28 9 L30 14"></path><circle cx="24" cy="26" r="7"></circle><circle cx="36" cy="19" r="1.4" fill="#1f3a5f" stroke="none"></circle></svg>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 1px;"><div style="font: 600 22px Caveat, cursive; color: #1f3a5f;">fotografie</div><svg width="56" height="8" viewBox="0 0 64 10" fill="none" stroke="#b5443c" stroke-width="1.8" stroke-linecap="round"><path d="M3 6 Q16 3 32 6 T61 4"></path></svg></div>
+            </div>
+          </div>
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(180deg); background: #22344e; border: 2.2px solid #1f3a5f; border-radius: 18px 235px 16px 225px / 225px 18px 235px 16px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(247,241,225,0.07) 0 2px, transparent 2px 11px), repeating-linear-gradient(-45deg, rgba(247,241,225,0.05) 0 2px, transparent 2px 13px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 8px; border: 1.5px dashed rgba(247,241,225,0.45); border-radius: 14px 225px 12px 215px / 215px 14px 225px 12px; pointer-events: none;"></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><div style="font: 700 42px Caveat, cursive; color: #f7f1e1;">AK</div><div style="font-size: 18px; color: #d98e86;">♥</div><div style="font: 600 17px Caveat, cursive; color: rgba(247,241,225,0.85);">naar fotografie →</div></div><img src="illustraties/kaart-fotografie-achterkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;">
+          </div>
+        </div>
+      </a>
+      <a href="#design" aria-label="Naar sectie design" onMouseEnter="{{ hovIn5 }}" onMouseLeave="{{ hovOut }}" style="text-decoration: none; width: 152px; height: 214px; position: relative; transform: {{ card5T }}; opacity: {{ cardsO }}; transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) 0.27s, opacity 0.4s ease 0.27s; perspective: 900px; display: block; cursor: pointer;" style-hover="transform: translateY(-12px) rotate(-1.5deg);">
+        <div style="position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 0.7s cubic-bezier(0.35, 0.15, 0.25, 1); transform: {{ flip5 }};">
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; background: #fdfaf1; border: 2.2px solid #1f3a5f; border-radius: 235px 16px 225px 18px / 18px 225px 16px 235px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(31,58,95,0.03) 0 1.5px, transparent 1.5px 10px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 6px; border: 1px solid rgba(31,58,95,0.3); border-radius: 225px 12px 215px 14px / 14px 215px 12px 225px; pointer-events: none;"></div>
+            <div style="position: absolute; top: 12px; left: 15px; color: #b5443c; text-align: center; line-height: 1.05;"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♦</div></div>
+            <div style="position: absolute; bottom: 12px; right: 15px; color: #b5443c; text-align: center; line-height: 1.05; transform: rotate(180deg);"><div style="font: 700 15px Inter, sans-serif;">A</div><div style="font-size: 13px;">♦</div></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 7px;">
+              <img src="illustraties/kaart-design-voorkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;"><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Handgetekende liniaal"><path d="M10 40 L38 12 L38 40 Z"></path><path d="M22 40 L22 36 M28 40 L28 33 M34 40 L34 30" stroke-width="1.6"></path></svg>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 1px;"><div style="font: 600 22px Caveat, cursive; color: #1f3a5f;">design</div><svg width="56" height="8" viewBox="0 0 64 10" fill="none" stroke="#b5443c" stroke-width="1.8" stroke-linecap="round"><path d="M3 5 Q18 7 34 4 T61 6"></path></svg></div>
+            </div>
+          </div>
+          <div style="position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(180deg); background: #22344e; border: 2.2px solid #1f3a5f; border-radius: 235px 16px 225px 18px / 18px 225px 16px 235px; box-shadow: 0 4px 10px rgba(31,58,95,0.14); display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box;">
+            <div style="position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(247,241,225,0.07) 0 2px, transparent 2px 11px), repeating-linear-gradient(-45deg, rgba(247,241,225,0.05) 0 2px, transparent 2px 13px); pointer-events: none;"></div>
+            <div style="position: absolute; inset: 8px; border: 1.5px dashed rgba(247,241,225,0.45); border-radius: 225px 12px 215px 14px / 14px 215px 12px 225px; pointer-events: none;"></div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;"><div style="font: 700 42px Caveat, cursive; color: #f7f1e1;">AK</div><div style="font-size: 18px; color: #d98e86;">♦</div><div style="font: 600 17px Caveat, cursive; color: rgba(247,241,225,0.85);">naar design →</div></div><img src="illustraties/kaart-design-achterkant.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;">
+          </div>
+        </div>
+      </a>
+    </div>
+    <div style="font: 600 24px Caveat, cursive; color: #1f3a5f; opacity: 0.75;">kies een kaart, welke dan ook… ↑</div>
+  </section>
+
+  <!-- ===== OVER MIJ ===== -->
+  <section id="over" data-screen-label="Over mij" style="padding: 26px 40px 64px; display: flex; justify-content: center; position: relative;">
+    <div style="position: absolute; top: 20px; right: 12%; font-size: 18px; color: #5a7d5a; animation: twinkle 4.5s ease-in-out infinite;" aria-hidden="true">✦</div>
+    <div style="position: absolute; bottom: 44px; left: 9%; font-size: 16px; color: #b5443c; opacity: 0.5; animation: floaty 4s ease-in-out infinite alternate;" aria-hidden="true">✦</div>
+    <div style="max-width: 880px; display: flex; gap: 48px; align-items: center; flex-wrap: wrap; justify-content: center; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 35%;">
+      <div style="flex: none; width: 230px; background: #fdfaf1; border: 1px solid rgba(31,58,95,0.2); box-shadow: 0 8px 22px rgba(31,58,95,0.16); padding: 12px 12px 14px; transform: rotate(-3deg); display: flex; flex-direction: column; gap: 10px; position: relative;">
+        <div aria-hidden="true" style="position: absolute; top: -11px; left: 50%; transform: translateX(-50%) rotate(-4deg); width: 94px; height: 24px; background: rgba(90,125,90,0.4); box-shadow: 0 1px 3px rgba(31,58,95,0.15);"></div>
+        <div style="width: 206px; height: 250px; background: #dcd8cc; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center;">
+          <div style="font: 600 11px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 8px;">fotos/polaroid.jpg</div>
+          <img src="fotos/polaroid.jpg" alt="Foto van Ashvin Kandiah" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div style="height: 22px;"></div>
+      </div>
+      <div style="max-width: 500px; display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <h2 style="font: 700 40px Caveat, cursive; color: #b5443c; margin: 0;">Over mij</h2>
+          <svg width="70" height="12" viewBox="0 0 70 12" fill="none" stroke="#b5443c" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="margin-top: 12px;"><path d="M3 7 Q18 3 35 7 T67 6" stroke-dasharray="90" stroke-dashoffset="90" style="animation: draw 1.1s ease forwards; animation-timeline: view(); animation-range: entry 10% entry 55%;"></path></svg>
+        </div>
+        <p style="font: 400 16.5px/1.7 Inter, sans-serif; color: #2c3a4d; margin: 0;">Ik ben iemand die altijd nieuwsgierig is naar hoe dingen werken en waarom ze zijn zoals ze zijn. Dat is eigenlijk de rode draad in alles wat ik doe: <b>nieuwsgierigheid omzetten in kennis en die kennis vervolgens weer doorgeven aan anderen.</b></p><p style="font: 400 16.5px/1.7 Inter, sans-serif; color: #2c3a4d; margin: 0;">Mijn brede en veelzijdige achtergrond heeft me geleerd kansen te grijpen en het maximale te halen uit wat er op mijn pad komt. Kansen zijn niet vanzelfsprekend; je moet zelf initiatief nemen om je volledige potentieel te bereiken.</p>
+        
+      </div>
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="height: 34px; background: {{ bg }}; margin-bottom: -1px;"><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none" style="display: block; filter: drop-shadow(0 -5px 5px rgba(31,58,95,0.18));"><path transform="translate(0 -5)" opacity="0.5" d="M0 34 L0 16 L60 8 L140 20 L215 5 L300 18 L380 4 L460 17 L545 6 L630 20 L710 6 L790 18 L870 5 L950 19 L1030 7 L1110 18 L1200 9 L1200 34 Z" fill="{{ bgAlt }}"></path><path d="M0 34 L0 12 L48 22 L110 4 L180 18 L260 3 L330 16 L410 6 L500 20 L570 5 L650 17 L730 8 L820 22 L900 4 L980 18 L1060 8 L1130 20 L1200 10 L1200 34 Z" fill="{{ bgAlt }}"></path></svg></div>
+  <!-- ===== SCHRIJVEN ===== -->
+  <section id="schrijven" data-screen-label="Schrijven" style="background: {{ bgAlt }}; padding: 64px 40px; display: flex; justify-content: center; scroll-margin-top: 60px; position: relative; overflow: hidden;">
+    <div aria-hidden="true" style="position: absolute; bottom: 44px; left: 4%; font-size: 26px; color: #b5443c; opacity: 0.5; animation: twinkle 4.2s ease-in-out infinite;">✦</div>
+    <div aria-hidden="true" style="position: absolute; top: 34px; left: 8%; font: 600 24px Caveat, cursive; color: #5a7d5a; opacity: 0.55; transform: rotate(-6deg);">Elk verhaal is uniek!</div>
+    <svg aria-hidden="true" style="position: absolute; bottom: -30px; right: -20px; opacity: 0.14;" width="220" height="220" viewBox="0 0 120 120" fill="none"><path d="M60 14 C90 12 106 34 104 58 C102 86 84 106 58 105 C32 104 14 84 16 58 C18 32 34 16 60 14 Z" stroke="#8a6f4d" stroke-width="7"></path><path d="M60 26 C82 24 94 40 93 58 C92 78 78 94 58 93" stroke="#8a6f4d" stroke-width="2"></path></svg>
+    <div style="max-width: 1000px; width: 100%; display: flex; flex-direction: column; gap: 26px; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;">
+      <div style="display: flex; align-items: baseline; gap: 16px;">
+        <div style="font-size: 30px; color: #1f3a5f;">♠</div>
+        <h2 style="font: 700 46px Caveat, cursive; color: #b5443c; margin: 0;">Schrijven</h2>
+        <svg width="90" height="14" viewBox="0 0 90 14" fill="none" stroke="#b5443c" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9 Q22 4 45 9 T86 8" stroke-dasharray="110" stroke-dashoffset="110" style="animation: draw 1.1s ease forwards; animation-timeline: view(); animation-range: entry 15% entry 60%;"></path></svg>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;">
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <p style="font: 400 15.5px/1.7 Inter, sans-serif; margin: 0;">Als redacteur schrijf ik momenteel voor Studenten.com en Arts in Spe. Waar ik voor Studenten.com schrijf over alles wat speelt rondom het leven van een student richt ik mij bij Arts in Spe meer op geneeskundestudenten en andere in de mediche sector.&nbsp;</p>
+          <p style="font: 400 15.5px/1.7 Inter, sans-serif; margin: 0;">Een goed stuk bevat naar mijn mening drie onmisbare componenten; relevantie, een hook en de rode draad. Elke verhaal is weliswaar om te toveren in een prachtig artikel, maar dan moet je wel de aandacht van de lezer kunnen behouden van begin tot eind.<br></p>
+          <p style="font: 400 15.5px/1.7 Inter, sans-serif; margin: 0;">Ik werk graag samen met anderen aan stukken om van elkaar te leren en nieuwe invalshoeken te bestuderen.&nbsp;</p>
+          <span style="position: relative; display: block; width: 170px; height: 128px; opacity: 0.6; transform: rotate(-2deg); margin-top: 10px;"><img src="illustraties/typmachine.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; z-index: 2;"><svg width="170" height="128" viewBox="0 0 170 120" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="55" y="6" width="60" height="36" rx="2" fill="#fdfaf1"></rect>
+            <path d="M63 16 L107 16 M63 24 L100 24 M63 32 L95 32" stroke-width="1.4" opacity="0.6"></path>
+            <path d="M40 42 L130 42 L134 54 L36 54 Z" fill="#fdfaf1"></path>
+            <circle cx="28" cy="48" r="5"></circle><circle cx="142" cy="48" r="5"></circle>
+            <path d="M30 54 L140 54 L148 80 L22 80 Z" fill="#fdfaf1"></path>
+            <circle cx="50" cy="64" r="2.6"></circle><circle cx="62" cy="64" r="2.6"></circle><circle cx="74" cy="64" r="2.6"></circle><circle cx="86" cy="64" r="2.6"></circle><circle cx="98" cy="64" r="2.6"></circle><circle cx="110" cy="64" r="2.6"></circle><circle cx="122" cy="64" r="2.6"></circle>
+            <circle cx="56" cy="72" r="2.6"></circle><circle cx="68" cy="72" r="2.6"></circle><circle cx="80" cy="72" r="2.6"></circle><circle cx="92" cy="72" r="2.6"></circle><circle cx="104" cy="72" r="2.6"></circle><circle cx="116" cy="72" r="2.6"></circle>
+            <path d="M22 80 L16 94 L154 94 L148 80"></path>
+            <path d="M60 87 L110 87" stroke-width="4.5"></path>
+            <path d="M120 30 Q132 22 138 10" stroke="#b5443c" stroke-width="1.8"></path><text x="126" y="8" font-family="Caveat, cursive" font-size="16" fill="#b5443c" stroke="none">tik tik ✎</text>
+          </svg></span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          <div style="font: 600 22px Caveat, cursive; color: #b5443c; transform: {{ rotKop }};">uitgelicht werk ↓</div>
+          <div style="position: relative;">
+            <a href="https://www.medischcontact.nl/arts-in-spe/nieuws/ais-artikel/druk-schurft-de-kop-in" target="_blank" rel="noopener" style="background: #fbf6e8; border-top: 4px double #1f3a5f; border-bottom: 1px solid rgba(31,58,95,0.35); box-shadow: 0 4px 12px rgba(31,58,95,0.1); clip-path: polygon(0 0, 100% 0, 100% 97%, 93% 100%, 85% 97%, 76% 100%, 67% 97%, 58% 100%, 48% 97%, 39% 100%, 30% 97%, 21% 100%, 12% 97%, 5% 100%, 0 97%); padding: 12px 18px 20px; transform: rotate(0.6deg); display: flex; flex-direction: column; gap: 5px; text-decoration: none; color: #2c3a4d; transition: transform 0.25s ease, box-shadow 0.25s ease;" style-hover="transform: rotate(-1.4deg) translateY(-3px); box-shadow: 0 10px 22px rgba(31,58,95,0.16);">
+              <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(31,58,95,0.3); padding-bottom: 4px;"><div style="font: 700 10px Inter, sans-serif; letter-spacing: 2px; color: #8a8272;">ARTS IN SPE · MEDISCH CONTACT</div><div style="font: 500 10px 'Courier New', monospace; color: #8a8272;">in druk ✦</div></div>
+              <div style="font: 700 17px/1.25 Georgia, serif; color: #1f3a5f;">Druk schurft de kop in</div>
+              <div style="font: 400 13px/1.5 Georgia, serif; text-align: justify;">Medisch artikel over de schurftopmars onder studenten — in het blad dat elke editie door duizenden geneeskundestudenten wordt gelezen.</div>
+              <div style="font: 600 16px Caveat, cursive; color: #b5443c;">lees het knipsel →</div>
+            </a>
+            <div aria-hidden="true" style="position: absolute; top: -9px; left: 34px; transform: rotate(-5deg); width: 74px; height: 20px; background: rgba(181,68,60,0.32); box-shadow: 0 1px 3px rgba(31,58,95,0.14);"></div>
+          </div>
+          <div style="position: relative;">
+            <a href="https://studenten.com/blog/waarom-online-nepapotheken-steeds-populairder-worden-onder-studenten-en-dat-heel-gevaarlijk-is" target="_blank" rel="noopener" style="background: #fbf6e8; border-top: 4px double #1f3a5f; border-bottom: 1px solid rgba(31,58,95,0.35); box-shadow: 0 4px 12px rgba(31,58,95,0.1); clip-path: polygon(0 0, 100% 0, 100% 96%, 95% 100%, 88% 97%, 79% 100%, 70% 97%, 61% 100%, 52% 97%, 42% 100%, 33% 97%, 24% 100%, 15% 97%, 7% 100%, 0 96%); padding: 12px 18px 20px; transform: rotate(-0.5deg); display: flex; flex-direction: column; gap: 5px; text-decoration: none; color: #2c3a4d; transition: transform 0.25s ease, box-shadow 0.25s ease;" style-hover="transform: rotate(1.3deg) translateY(-3px); box-shadow: 0 10px 22px rgba(31,58,95,0.16);">
+              <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(31,58,95,0.3); padding-bottom: 4px;"><div style="font: 700 10px Inter, sans-serif; letter-spacing: 2px; color: #8a8272;">STUDENTEN.COM</div><div style="font: 500 10px 'Courier New', monospace; color: #8a8272;">in het nieuws</div></div>
+              <div style="font: 700 17px/1.25 Georgia, serif; color: #1f3a5f;">Waarom online nepapotheken steeds populairder worden onder studenten</div>
+              <div style="font: 400 13px/1.5 Georgia, serif; text-align: justify;">Over de gevaren van medicijnen bestellen buiten de apotheek om — bracht het gesprek terug in de media.</div>
+              <div style="font: 600 16px Caveat, cursive; color: #b5443c;">lees het knipsel →</div>
+            </a>
+            <div aria-hidden="true" style="position: absolute; top: -9px; right: 40px; transform: rotate(4deg); width: 74px; height: 20px; background: rgba(90,125,90,0.35); box-shadow: 0 1px 3px rgba(31,58,95,0.14);"></div>
+          </div>
+          <div style="position: relative;">
+            <a href="https://www.scholieren.com/eindexamens2026/blogs/waarom-de-55-regel-moet-verdwijnen" target="_blank" rel="noopener" style="background: #fbf6e8; border-top: 4px double #1f3a5f; border-bottom: 1px solid rgba(31,58,95,0.35); box-shadow: 0 4px 12px rgba(31,58,95,0.1); clip-path: polygon(0 0, 100% 0, 100% 96%, 96% 100%, 90% 97%, 82% 100%, 73% 97%, 64% 100%, 55% 97%, 45% 100%, 36% 97%, 27% 100%, 18% 97%, 9% 100%, 3% 97%, 0 100%); padding: 12px 18px 20px; transform: rotate(-0.8deg); display: flex; flex-direction: column; gap: 5px; text-decoration: none; color: #2c3a4d; transition: transform 0.25s ease, box-shadow 0.25s ease;" style-hover="transform: rotate(1.1deg) translateY(-3px); box-shadow: 0 10px 22px rgba(31,58,95,0.16);">
+              <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(31,58,95,0.3); padding-bottom: 4px;"><div style="font: 700 10px Inter, sans-serif; letter-spacing: 2px; color: #8a8272;">SCHOLIEREN.COM · EINDEXAMENS</div><div style="font: 500 10px 'Courier New', monospace; color: #8a8272;">±100.000× gelezen</div></div>
+              <div style="font: 700 17px/1.25 Georgia, serif; color: #1f3a5f;">Waarom de 5,5-regel moet verdwijnen</div>
+              <div style="font: 400 13px/1.5 Georgia, serif; text-align: justify;">Opiniestuk over de kernvakkenregel — opgepakt door andere nieuwsplatforms.</div>
+              <div style="font: 600 16px Caveat, cursive; color: #b5443c;">lees het knipsel →</div>
+            </a>
+            <div aria-hidden="true" style="position: absolute; top: -9px; left: 50%; transform: translateX(-50%) rotate(-3deg); width: 74px; height: 20px; background: rgba(31,58,95,0.22); box-shadow: 0 1px 3px rgba(31,58,95,0.14);"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="height: 34px; background: {{ bgAlt }}; margin-bottom: -1px;"><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none" style="display: block; filter: drop-shadow(0 -5px 5px rgba(31,58,95,0.18));"><path transform="translate(0 -5)" opacity="0.5" d="M0 34 L0 12 L48 22 L110 4 L180 18 L260 3 L330 16 L410 6 L500 20 L570 5 L650 17 L730 8 L820 22 L900 4 L980 18 L1060 8 L1130 20 L1200 10 L1200 34 Z" fill="#edf1e2"></path><path d="M0 34 L0 16 L60 8 L140 20 L215 5 L300 18 L380 4 L460 17 L545 6 L630 20 L710 6 L790 18 L870 5 L950 19 L1030 7 L1110 18 L1200 9 L1200 34 Z" fill="#edf1e2"></path></svg></div>
+  <!-- ===== LESGEVEN ===== -->
+  <section id="lesgeven" data-screen-label="Lesgeven" style="background: #edf1e2; padding: 64px 40px; display: flex; flex-direction: column; align-items: center; gap: 32px; scroll-margin-top: 60px; position: relative;">
+    <div style="position: absolute; top: 34px; right: 7%; font-size: 24px; color: #5a7d5a; animation: twinkle 4.4s ease-in-out infinite;" aria-hidden="true">✦</div>
+    <div style="position: absolute; bottom: 54px; left: 5%; font: 600 26px Caveat, cursive; color: #5a7d5a; opacity: 0.55; transform: rotate(-8deg); animation: floaty 4.8s ease-in-out infinite alternate;" aria-hidden="true">aha! →</div>
+    <div style="max-width: 1000px; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;">
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: baseline; gap: 16px;">
+          <div style="font-size: 30px; color: #1f3a5f;">♣</div>
+          <h2 style="font: 700 46px Caveat, cursive; color: #5a7d5a; margin: 0;">Lesgeven</h2>
+          <svg width="90" height="14" viewBox="0 0 90 14" fill="none" stroke="#5a7d5a" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 8 Q24 12 46 7 T86 9" stroke-dasharray="110" stroke-dashoffset="110" style="animation: draw 1.1s ease forwards; animation-timeline: view(); animation-range: entry 15% entry 60%;"></path></svg>
+        </div>
+        <p style="font: 400 15.5px/1.7 Inter, sans-serif; margin: 0;">Inmiddels geef ik al bijna <b>vijf jaar</b> bijles en doe ik dat nog altijd met veel plezier. Ik doe dit zowel privé als via externe bedrijven, zoals <b>Bijles aan Huis</b> en <b>BLIJLES</b>, en heb al tientallen leerlingen mogen helpen betere cijfers én meer zelfvertrouwen te krijgen.</p>
+        <div style="font: 400 15.5px/1.7 Inter, sans-serif; margin: 0;"><div>Ik gebruik verschillende uitlegmethodes, schakel snel tussen niveaus en blijf met enthousiasme zoeken naar de aanpak die het beste bij de leerling past. Moeilijke stof helder en begrijpelijk uitleggen, afgestemd op het niveau van de leerling: daar ligt mijn kracht.</div></div>
+        <div style="font: 600 24px Caveat, cursive; color: #b5443c; transform: {{ rotQuote1 }};">"de grootste voldoening: iemand iets zien begrijpen wat eerst moeilijk leek"</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="background: #33463c; border: 8px solid #8a6f4d; border-radius: 8px; box-shadow: 0 10px 26px rgba(31,58,95,0.2); padding: 18px 20px; position: relative; transform: rotate(-1deg);">
+          <img src="illustraties/whiteboard.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; border-radius: 2px;"><svg width="100%" height="164" viewBox="0 0 380 170" fill="none" stroke="#f2eddc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Schoolbord met de stelling van Pythagoras">
+            <text x="18" y="40" font-family="Caveat, cursive" font-size="31" fill="#f2eddc" stroke="none">a² + b² = c²</text>
+            <path d="M200 26 Q222 14 244 24" stroke="#e8c983" stroke-dasharray="150" stroke-dashoffset="150" style="animation: draw 1s ease forwards; animation-timeline: view(); animation-range: entry 20% entry 60%;"></path><path d="M244 24 L235 20 M244 24 L238 31" stroke="#e8c983"></path>
+            <text x="254" y="36" font-family="Caveat, cursive" font-size="25" fill="#e8c983" stroke="none">Pythagoras!</text>
+            <path d="M60 150 L60 74 L188 150 Z" stroke-dasharray="360" stroke-dashoffset="360" style="animation: draw 1.4s ease forwards; animation-timeline: view(); animation-range: entry 20% entry 65%;"></path>
+            <path d="M60 136 L74 136 L74 150" stroke-width="1.8"></path>
+            <text x="38" y="116" font-family="Caveat, cursive" font-size="26" fill="#f2eddc" stroke="none">a</text>
+            <text x="118" y="166" font-family="Caveat, cursive" font-size="26" fill="#f2eddc" stroke="none">b</text>
+            <text x="130" y="102" font-family="Caveat, cursive" font-size="26" fill="#e8c983" stroke="none">c</text>
+            <text x="230" y="96" font-family="Caveat, cursive" font-size="26" fill="#f2eddc" stroke="none">hoe dan?</text>
+            <path d="M246 110 Q260 124 280 122" stroke="#e8c983" stroke-dasharray="140" stroke-dashoffset="140" style="animation: draw 1s ease 0.3s forwards; animation-timeline: view(); animation-range: entry 25% entry 65%;"></path><path d="M280 122 L272 116 M280 122 L272 127" stroke="#e8c983"></path>
+            <text x="288" y="138" font-family="Caveat, cursive" font-size="25" fill="#f2eddc" stroke="none">stap voor<tspan x="288" dy="24">stap!</tspan></text>
+          </svg>
+          <div style="position: absolute; bottom: -22px; right: 26px; width: 58px; height: 9px; background: #f2eddc; border-radius: 3px; box-shadow: 0 2px 4px rgba(0,0,0,0.2);" aria-hidden="true"></div>
+        </div>
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(31,58,95,0.4); border-radius: 10px; padding: 12px 18px; display: flex; gap: 12px; align-items: baseline;"><div style="font: 700 14px Inter, sans-serif; color: #1f3a5f; flex: none; width: 84px;">Vakken</div><div style="font: 400 14.5px/1.6 Inter, sans-serif;">Biologie, natuurkunde, scheikunde, Engels,&nbsp; bedrijfseconomie en wiskunde B.</div></div>
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(31,58,95,0.4); border-radius: 10px; padding: 12px 18px; display: flex; gap: 12px; align-items: baseline;"><div style="font: 700 14px Inter, sans-serif; color: #1f3a5f; flex: none; width: 84px;">Aanpak</div><div style="font: 400 14.5px/1.6 Inter, sans-serif;">Verschillende uitlegmethodes inzetten, snel schakelen en de aanpak afstemmen op de leerling.</div></div>
+        <a href="#contact" style="align-self: flex-start; font: 600 15px Inter, sans-serif; color: #f7f1e1; background: #b5443c; text-decoration: none; padding: 12px 24px; border-radius: 999px; margin-top: 4px; transition: transform 0.2s ease, box-shadow 0.2s ease;" style-hover="transform: translateY(-2px); box-shadow: 0 8px 18px rgba(181,68,60,0.3); color: #f7f1e1;">neem contact op →</a>
+      </div>
+    </div>
+    <div style="max-width: 1000px; width: 100%; display: flex; flex-direction: column; gap: 14px; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;">
+      <div style="font: 600 24px Caveat, cursive; color: #5a7d5a; transform: rotate(-1deg);">wat leerlingen &amp; ouders zeggen ↓</div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;">
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(90,125,90,0.55); border-radius: 14px 14px 14px 3px; padding: 16px 18px; transform: rotate(-0.8deg); display: flex; flex-direction: column; gap: 8px;">
+          <div style="font: 600 20px/1.35 Caveat, cursive; color: #2c3a4d;">"Eindelijk snap ik wiskunde B — van een 4,8 naar een 7,2."</div>
+          <div style="font: 500 12px Inter, sans-serif; color: #8a8272;">Floris · leerling vwo 4</div>
+        </div>
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(90,125,90,0.55); border-radius: 14px 14px 3px 14px; padding: 16px 18px; transform: rotate(0.6deg); display: flex; flex-direction: column; gap: 8px;">
+          <div style="font: 600 20px/1.35 Caveat, cursive; color: #2c3a4d;">"Hij legt het net zo vaak op een andere manier uit tot het klikt — zonder dat het stom voelt."</div>
+          <div style="font: 500 12px Inter, sans-serif; color: #8a8272;">Iris · leerling havo 4</div>
+        </div>
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(90,125,90,0.55); border-radius: 14px 14px 14px 3px; padding: 16px 18px; transform: rotate(-0.4deg); display: flex; flex-direction: column; gap: 8px;">
+          <div style="font: 600 20px/1.35 Caveat, cursive; color: #2c3a4d;">"Ons kind gaat weer met vertrouwen naar toetsen."</div>
+          <div style="font: 500 12px Inter, sans-serif; color: #8a8272;">Marielle · ouder</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="height: 34px; background: #edf1e2; margin-bottom: -1px;"><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none" style="display: block; filter: drop-shadow(0 -5px 5px rgba(31,58,95,0.22));"><path transform="translate(0 -5)" opacity="0.5" d="M0 34 L0 16 L60 8 L140 20 L215 5 L300 18 L380 4 L460 17 L545 6 L630 20 L710 6 L790 18 L870 5 L950 19 L1030 7 L1110 18 L1200 9 L1200 34 Z" fill="#22344e"></path><path d="M0 34 L0 12 L48 22 L110 4 L180 18 L260 3 L330 16 L410 6 L500 20 L570 5 L650 17 L730 8 L820 22 L900 4 L980 18 L1060 8 L1130 20 L1200 10 L1200 34 Z" fill="#22344e"></path></svg></div>
+  <!-- ===== GENEESKUNDE ===== -->
+  <section id="geneeskunde" data-screen-label="Geneeskunde" style="background: #22344e; padding: 70px 40px; display: flex; justify-content: center; scroll-margin-top: 60px; position: relative; overflow: hidden;">
+    <svg aria-hidden="true" style="position: absolute; top: 44px; right: 3%; opacity: 0.38; animation: floaty 5s ease-in-out infinite alternate;" width="160" height="216" viewBox="0 0 80 108" fill="none" stroke="#d98e86" stroke-width="2.4" stroke-linecap="round"><path d="M22 8 Q14 34 26 52 Q34 64 40 64 Q46 64 54 52 Q66 34 58 8"></path><path d="M40 64 L40 78" stroke-width="2.6"></path><circle cx="40" cy="88" r="9"></circle><circle cx="40" cy="88" r="3.4" fill="#d98e86" stroke="none"></circle><path d="M19 5 L26 11 M61 5 L54 11" stroke-width="3"></path></svg>
+    <div aria-hidden="true" style="position: absolute; bottom: 54px; left: 4%; font-size: 30px; color: rgba(217,142,134,0.5); animation: twinkle 4.6s ease-in-out infinite;">✚</div>
+    <div aria-hidden="true" style="position: absolute; top: 34px; left: 12%; font-size: 18px; color: rgba(247,241,225,0.35); animation: twinkle 5.4s ease-in-out 1.6s infinite;">✦</div>
+    <svg aria-hidden="true" style="position: absolute; bottom: 30px; right: 14%; opacity: 0.4;" width="60" height="54" viewBox="0 0 60 54" fill="none" stroke="#d98e86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M30 48 Q6 30 6 16 Q6 4 17 4 Q26 4 30 13 Q34 4 43 4 Q54 4 54 16 Q54 30 30 48"></path></svg>
+    <div style="max-width: 1000px; width: 100%; display: flex; flex-direction: column; gap: 26px; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;">
+      <div style="display: flex; align-items: baseline; gap: 16px;">
+        <div style="font: 700 13px Inter, sans-serif; letter-spacing: 2px; color: #d98e86; border: 1.5px solid #d98e86; border-radius: 4px; padding: 3px 9px;">JOKER</div>
+        <h2 style="font: 700 46px Caveat, cursive; color: #d98e86; margin: 0;">Geneeskunde</h2>
+        <svg width="90" height="14" viewBox="0 0 90 14" fill="none" stroke="#d98e86" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9 Q22 4 45 9 T86 7" stroke-dasharray="110" stroke-dashoffset="110" style="animation: draw 1.1s ease forwards; animation-timeline: view(); animation-range: entry 15% entry 60%;"></path></svg>
+      </div>
+      <div style="display: flex; gap: 32px; align-items: center; flex-wrap: wrap;">
+        <div style="font: 400 16px/1.7 Inter, sans-serif; color: rgba(247,241,225,0.9); margin: 0; flex: 1; min-width: 320px;"><div>Bachelor Geneeskunde aan de <b>Erasmus Universiteit Rotterdam</b> (start 2025/2026). Gekozen vanwege mijn fascinatie voor het menselijk lichaam, mijn wens om iets voor mensen te betekenen en de directe klik met zowel de opleiding als de stad.</div><div><br></div></div>
+        <div style="flex: none; width: 250px; background: #f7f1e1; padding: 9px 9px 12px; transform: rotate(2deg); box-shadow: 0 10px 26px rgba(0,0,0,0.3); display: flex; flex-direction: column; gap: 7px; position: relative;">
+          <div aria-hidden="true" style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%) rotate(3deg); width: 88px; height: 22px; background: rgba(217,142,134,0.45); box-shadow: 0 1px 3px rgba(0,0,0,0.2);"></div>
+          <div style="width: 232px; height: 150px; background: #dcd8cc; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center;">
+            <div style="font: 600 11px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 8px;">fotos/erasmus-mc.jpg</div>
+            <img src="fotos/erasmus-mc.jpg" alt="Erasmus MC in Rotterdam" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="font: 600 17px Caveat, cursive; color: #1f3a5f; text-align: center;">Erasmus MC, Rotterdam ✚</div>
+        </div>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+        <div style="border: 1.5px solid rgba(247,241,225,0.35); border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 5px;"><div style="font: 600 21px Caveat, cursive; color: #d98e86;">honours ✦</div><div style="font: 600 15px Inter, sans-serif; color: #f7f1e1;">Quirido Honours College</div><div style="font: 400 13.5px/1.55 Inter, sans-serif; color: rgba(247,241,225,0.75);"><div><div>Deelname aan een extracurriculair programma tijdens de bachelor, gericht op verdieping binnen geneeskunde, wetenschap en maatschappij.</div><div><br></div></div><div><br></div></div></div>
+        <div style="border: 1.5px solid rgba(247,241,225,0.35); border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 5px;"><div style="font: 600 21px Caveat, cursive; color: #d98e86;">acute zorg ✚</div><div style="font: 600 15px Inter, sans-serif; color: #f7f1e1;">Studentteam Acute Zorg</div><div style="font: 400 13.5px/1.55 Inter, sans-serif; color: rgba(247,241,225,0.75);"><div><div>Student-instructeur Acute Geneeskunde bij het Erasmus MC, gespecialiseerd in onderwijs rondom o.a. Basic Life Support (BLS), de ABCDE-methode en acute zorg.</div><div><br></div></div><div><br></div></div></div>
+        <div style="border: 1.5px solid rgba(247,241,225,0.35); border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 5px;"><div style="font: 600 21px Caveat, cursive; color: #d98e86;">kliniek</div><div style="font: 600 15px Inter, sans-serif; color: #f7f1e1;">Medical assistant</div><div style="font: 400 13.5px/1.55 Inter, sans-serif; color: rgba(247,241,225,0.75);"><div>Werkzaam bij Acibadem IMC in Rotterdam op de polikliniekafdeling, waaronder het pijncentrum, cardiologie en de POK. Ondersteuning van artsen en bijdragen aan de patiëntenzorg.</div><div><br></div></div></div>
+        <div style="border: 1.5px solid rgba(247,241,225,0.35); border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 5px;"><div style="font: 600 21px Caveat, cursive; color: #d98e86;">vereniging</div><div style="font: 600 15px Inter, sans-serif; color: #f7f1e1;">Secretaris Intern &amp; Promotie · MFVR</div><div style="font: 400 13.5px/1.55 Inter, sans-serif; color: rgba(247,241,225,0.75);">Jaarvertegenwoordiger; wekelijkse vergaderingen en focusgroepen om het onderwijs te verbeteren.</div></div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+        <svg width="220" height="34" viewBox="0 0 220 34" fill="none" stroke="#d98e86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18 L58 18 L68 18 L76 6 L86 30 L94 12 L100 18 L214 18" stroke-dasharray="330" stroke-dashoffset="330" style="animation: draw 1.6s ease forwards; animation-timeline: view(); animation-range: entry 10% entry 70%;"></path></svg>
+        <div style="font: 600 22px Caveat, cursive; color: rgba(247,241,225,0.8);">Interesses: snijdende disciplines &amp; cardiovasculaire geneeskunde</div>
+      </div>
+      
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="height: 34px; background: #22344e; margin-bottom: -1px;"><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none" style="display: block; filter: drop-shadow(0 -5px 5px rgba(0,0,0,0.3));"><path transform="translate(0 -5)" opacity="0.5" d="M0 34 L0 16 L60 8 L140 20 L215 5 L300 18 L380 4 L460 17 L545 6 L630 20 L710 6 L790 18 L870 5 L950 19 L1030 7 L1110 18 L1200 9 L1200 34 Z" fill="{{ bg }}"></path><path d="M0 34 L0 12 L48 22 L110 4 L180 18 L260 3 L330 16 L410 6 L500 20 L570 5 L650 17 L730 8 L820 22 L900 4 L980 18 L1060 8 L1130 20 L1200 10 L1200 34 Z" fill="{{ bg }}"></path></svg></div>
+  <!-- ===== FOTOGRAFIE ===== -->
+  <section id="fotografie" data-screen-label="Fotografie" style="padding: 64px 0 64px; display: flex; justify-content: center; scroll-margin-top: 60px; position: relative; overflow: hidden;">
+    <svg aria-hidden="true" style="position: absolute; top: 40px; right: 4%; opacity: 0.5; transform: rotate(8deg); animation: floaty 4.8s ease-in-out infinite alternate;" width="130" height="130" viewBox="0 0 48 48" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linecap="round"><rect x="7" y="14" width="34" height="24" rx="4"></rect><path d="M18 14 L20 9 L28 9 L30 14"></path><circle cx="24" cy="26" r="7"></circle><circle cx="24" cy="26" r="3.4" stroke-width="1.2"></circle><circle cx="36" cy="19" r="1.4" fill="#1f3a5f" stroke="none"></circle><path d="M44 8 L47 5 M46 12 L50 12" stroke="#b5443c"></path><path d="M11 18 L14 18" stroke-width="1.2"></path></svg>
+    <div aria-hidden="true" style="position: absolute; bottom: 60px; left: 4%; font-size: 24px; color: #5a7d5a; opacity: 0.55; animation: twinkle 4.6s ease-in-out infinite;">✦</div>
+    <div aria-hidden="true" style="position: absolute; top: 30px; left: 10%; font: 600 24px Caveat, cursive; color: #b5443c; opacity: 0.6; transform: rotate(-5deg);">klik! ✦</div>
+    <div style="max-width: 1100px; width: 100%; display: flex; flex-direction: column; gap: 22px; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; padding: 0 40px; box-sizing: border-box;">
+      <div style="display: flex; align-items: baseline; gap: 16px;">
+        <div style="font-size: 30px; color: #b5443c;">♥</div>
+        <h2 style="font: 700 46px Caveat, cursive; color: #1f3a5f; margin: 0;">Fotografie</h2>
+        <svg width="90" height="14" viewBox="0 0 90 14" fill="none" stroke="#b5443c" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 8 Q24 12 46 7 T86 9" stroke-dasharray="110" stroke-dashoffset="110" style="animation: draw 1.1s ease forwards; animation-timeline: view(); animation-range: entry 15% entry 60%;"></path></svg>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px; flex-wrap: wrap;">
+        <div style="font: 400 15.5px/1.7 Inter, sans-serif; margin: 0; max-width: 560px;"><div>Fotografie is mijn creatieve uitlaatklep. Dezelfde nieuwsgierigheid die mij drijft in alles wat ik doe, maar vertaald naar beelden in plaats van woorden.</div></div>
+        <div style="font: 600 21px Caveat, cursive; color: #5a7d5a;">klik op een foto om hem groter te zien →</div>
+      </div>
+      <div style="background: #22344e; border-radius: 10px; box-shadow: 0 12px 30px rgba(34,52,78,0.25); overflow: hidden;">
+        <div style="height: 20px; background-image: repeating-linear-gradient(90deg, transparent 0 12px, #faf6ec 12px 26px, transparent 26px 38px); background-position: center; background-size: 38px 11px; background-repeat: repeat-x;" aria-hidden="true"></div>
+        <div style="display: flex; width: max-content; animation: filmroll 110s linear infinite; padding: 6px 0 8px;" style-hover="animation-play-state: paused;">
+          <sc-for list="{{ fotos }}" as="ft" hint-placeholder-count="6">
+            <div onClick="{{ ft.open }}" style="flex: none; width: 210px; margin-right: 16px; display: flex; flex-direction: column; gap: 6px; cursor: pointer; transition: transform 0.2s ease;" style-hover="transform: translateY(-3px);">
+              <div style="aspect-ratio: 4/5; overflow: hidden; border-radius: 4px; position: relative; background: #d8d4c8; display: flex; align-items: center; justify-content: center; transition: filter 0.2s ease;" style-hover="filter: brightness(1.14);">
+                <div style="font: 600 10.5px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 8px;">{{ ft.src }}</div>{{ ft.img }}
+              </div>
+              <div style="font: 600 17px Caveat, cursive; color: rgba(247,241,225,0.9); text-align: center;">{{ ft.cap }}</div>
+            </div>
+          </sc-for>
+          <sc-for list="{{ fotos }}" as="ft" hint-placeholder-count="6">
+            <div onClick="{{ ft.open }}" aria-hidden="true" style="flex: none; width: 210px; margin-right: 16px; display: flex; flex-direction: column; gap: 6px; cursor: pointer; transition: transform 0.2s ease;" style-hover="transform: translateY(-3px);">
+              <div style="aspect-ratio: 4/5; overflow: hidden; border-radius: 4px; position: relative; background: #d8d4c8; display: flex; align-items: center; justify-content: center; transition: filter 0.2s ease;" style-hover="filter: brightness(1.14);">
+                <div style="font: 600 10.5px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 8px;">{{ ft.src }}</div>{{ ft.img }}
+              </div>
+              <div style="font: 600 17px Caveat, cursive; color: rgba(247,241,225,0.9); text-align: center;">{{ ft.cap }}</div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="height: 20px; background-image: repeating-linear-gradient(90deg, transparent 0 12px, #faf6ec 12px 26px, transparent 26px 38px); background-position: center; background-size: 38px 11px; background-repeat: repeat-x;" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="height: 34px; background: {{ bg }}; margin-bottom: -1px;"><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none" style="display: block; filter: drop-shadow(0 -5px 5px rgba(31,58,95,0.18));"><path transform="translate(0 -5)" opacity="0.5" d="M0 34 L0 16 L60 8 L140 20 L215 5 L300 18 L380 4 L460 17 L545 6 L630 20 L710 6 L790 18 L870 5 L950 19 L1030 7 L1110 18 L1200 9 L1200 34 Z" fill="{{ bgAlt }}"></path><path d="M0 34 L0 12 L48 22 L110 4 L180 18 L260 3 L330 16 L410 6 L500 20 L570 5 L650 17 L730 8 L820 22 L900 4 L980 18 L1060 8 L1130 20 L1200 10 L1200 34 Z" fill="{{ bgAlt }}"></path></svg></div>
+  <!-- ===== DESIGN ===== -->
+  <section id="design" data-screen-label="Design" style="background: {{ bgAlt }}; padding: 64px 40px; display: flex; justify-content: center; scroll-margin-top: 60px; position: relative; overflow: hidden;">
+    <svg aria-hidden="true" style="position: absolute; top: 48px; right: 4%; opacity: 0.4; transform: rotate(-8deg); animation: floaty 5s ease-in-out infinite alternate;" width="84" height="84" viewBox="0 0 48 48" fill="none" stroke="#1f3a5f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40 L38 12 L38 40 Z"></path><path d="M22 40 L22 36 M28 40 L28 33 M34 40 L34 30" stroke-width="1.4"></path><path d="M6 10 L14 4" stroke="#b5443c"></path></svg>
+    <div aria-hidden="true" style="position: absolute; bottom: 44px; left: 5%; font-size: 26px; color: #b5443c; opacity: 0.5; animation: twinkle 4.4s ease-in-out infinite;">✦</div>
+    <div style="max-width: 1000px; width: 100%; display: flex; flex-direction: column; gap: 22px; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;">
+      <div style="display: flex; align-items: baseline; gap: 16px;">
+        <div style="font-size: 30px; color: #b5443c;">♦</div>
+        <h2 style="font: 700 46px Caveat, cursive; color: #b5443c; margin: 0;">Design</h2>
+        <svg width="90" height="14" viewBox="0 0 90 14" fill="none" stroke="#5a7d5a" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9 Q22 4 45 9 T86 8" stroke-dasharray="110" stroke-dashoffset="110" style="animation: draw 1.1s ease forwards; animation-timeline: view(); animation-range: entry 15% entry 60%;"></path></svg>
+      </div>
+      <p style="font: 400 15.5px/1.7 Inter, sans-serif; margin: 0; max-width: 560px;">Ontwerpen en vormgeving zijn een andere manier om mijn nieuwsgierigheid te uiten. Van lay-out tot identiteit: nadenken over hoe iets het beste kan werken, maar dan visueel vertaald.</p>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(31,58,95,0.4); border-radius: 12px; overflow: hidden; transform: rotate(-0.6deg); transition: transform 0.2s ease, box-shadow 0.2s ease;" style-hover="transform: rotate(0deg) translateY(-4px); box-shadow: 0 12px 26px rgba(31,58,95,0.15);">
+          <div style="aspect-ratio: 4/3; background: #dcd8cc; position: relative; display: flex; align-items: center; justify-content: center;">
+            <div style="font: 600 11px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 8px;">fotos/design-01.jpg</div>
+            <img src="fotos/design-01.jpg" alt="Posterreeks introweek MFVR" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 12px 18px; display: flex; flex-direction: column; gap: 3px;"><div style="font: 700 15px Inter, sans-serif; color: #1f3a5f;">Posterreeks introweek MFVR</div><div style="font: 400 13px/1.5 Inter, sans-serif; color: #2c3a4d;">Speelse posters in één beeldtaal voor de introductieweek van de studievereniging.</div></div>
+        </div>
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(31,58,95,0.4); border-radius: 12px; overflow: hidden; transform: rotate(0.5deg); transition: transform 0.2s ease, box-shadow 0.2s ease;" style-hover="transform: rotate(0deg) translateY(-4px); box-shadow: 0 12px 26px rgba(31,58,95,0.15);">
+          <div style="aspect-ratio: 4/3; background: #dcd8cc; position: relative; display: flex; align-items: center; justify-content: center;">
+            <div style="font: 600 11px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 8px;">fotos/design-02.jpg</div>
+            <img src="fotos/design-02.jpg" alt="Huisstijl bijlespraktijk" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 12px 18px; display: flex; flex-direction: column; gap: 3px;"><div style="font: 700 15px Inter, sans-serif; color: #1f3a5f;">Huisstijl bijlespraktijk</div><div style="font: 400 13px/1.5 Inter, sans-serif; color: #2c3a4d;">Logo, kleuren en lesmateriaal-templates voor mijn eigen bijlespraktijk.</div></div>
+        </div>
+        <div style="background: #fdfaf1; border: 1.5px solid rgba(31,58,95,0.4); border-radius: 12px; overflow: hidden; transform: rotate(-0.4deg); transition: transform 0.2s ease, box-shadow 0.2s ease;" style-hover="transform: rotate(0deg) translateY(-4px); box-shadow: 0 12px 26px rgba(31,58,95,0.15);">
+          <div style="aspect-ratio: 4/3; background: #dcd8cc; position: relative; display: flex; align-items: center; justify-content: center;">
+            <div style="font: 600 11px 'Courier New', monospace; color: #6f6a5c; text-align: center; padding: 8px;">fotos/design-03.jpg</div>
+            <img src="fotos/design-03.jpg" alt="Infographic ABCDE-methode" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div style="padding: 12px 18px; display: flex; flex-direction: column; gap: 3px;"><div style="font: 700 15px Inter, sans-serif; color: #1f3a5f;">Infographic ABCDE-methode</div><div style="font: 400 13px/1.5 Inter, sans-serif; color: #2c3a4d;">Visuele samenvatting van de ABCDE-benadering voor medestudenten.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="height: 34px; background: {{ bgAlt }}; margin-bottom: -1px;"><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none" style="display: block; filter: drop-shadow(0 -5px 5px rgba(31,58,95,0.18));"><path transform="translate(0 -5)" opacity="0.5" d="M0 34 L0 12 L48 22 L110 4 L180 18 L260 3 L330 16 L410 6 L500 20 L570 5 L650 17 L730 8 L820 22 L900 4 L980 18 L1060 8 L1130 20 L1200 10 L1200 34 Z" fill="#edf1e2"></path><path d="M0 34 L0 16 L60 8 L140 20 L215 5 L300 18 L380 4 L460 17 L545 6 L630 20 L710 6 L790 18 L870 5 L950 19 L1030 7 L1110 18 L1200 9 L1200 34 Z" fill="#edf1e2"></path></svg></div>
+  <!-- ===== AMBITIE ===== -->
+  <section data-screen-label="Ambitie" style="background: #edf1e2; padding: 80px 40px; display: flex; justify-content: center; align-items: center; position: relative; overflow: hidden;">
+    <div style="position: absolute; top: 28px; left: 16%; font-size: 20px; color: #b5443c; animation: twinkle 4s ease-in-out infinite;" aria-hidden="true">✦</div>
+    <div style="position: absolute; bottom: 32px; right: 14%; font-size: 17px; color: #5a7d5a; animation: twinkle 5s ease-in-out 1.4s infinite;" aria-hidden="true">✦</div>
+    <svg aria-hidden="true" style="position: absolute; top: -40px; left: -30px; opacity: 0.16;" width="190" height="190" viewBox="0 0 120 120" fill="none"><path d="M60 14 C90 12 106 34 104 58 C102 86 84 106 58 105 C32 104 14 84 16 58 C18 32 34 16 60 14 Z" stroke="#8a6f4d" stroke-width="7"></path><path d="M60 26 C82 24 94 40 93 58 C92 78 78 94 58 93" stroke="#8a6f4d" stroke-width="2"></path></svg>
+    <div style="max-width: 780px; display: flex; flex-direction: column; align-items: center; gap: 16px; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 35%;">
+      <div style="font: 700 64px/0.5 Caveat, cursive; color: #b5443c;" aria-hidden="true">"</div>
+      <div style="text-align: center; font: 600 34px/1.45 Caveat, cursive; color: #1f3a5f; transform: {{ rotQuote2 }};">Over tien jaar ben ik hopelijk al arts — maar niet alléén arts. Ik wil blijven schrijven om ingewikkelde dingen begrijpelijk te maken, blijven lesgeven om kennis door te geven en blijven leren, gedreven door nieuwsgierigheid. Want er is altijd wel iets nieuws om te ontdekken en zo anderen beter te helpen.</div>
+      <svg width="150" height="14" viewBox="0 0 150 14" fill="none" stroke="#5a7d5a" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="opacity: 0.8;"><path d="M4 9 Q30 4 60 8 T110 7 T146 8"></path></svg>
+    </div>
+  </section>
+
+  <div aria-hidden="true" style="height: 34px; background: #edf1e2; margin-bottom: -1px;"><svg width="100%" height="34" viewBox="0 0 1200 34" preserveAspectRatio="none" style="display: block; filter: drop-shadow(0 -5px 5px rgba(31,58,95,0.22));"><path transform="translate(0 -5)" opacity="0.5" d="M0 34 L0 12 L48 22 L110 4 L180 18 L260 3 L330 16 L410 6 L500 20 L570 5 L650 17 L730 8 L820 22 L900 4 L980 18 L1060 8 L1130 20 L1200 10 L1200 34 Z" fill="#22344e"></path><path d="M0 34 L0 16 L60 8 L140 20 L215 5 L300 18 L380 4 L460 17 L545 6 L630 20 L710 6 L790 18 L870 5 L950 19 L1030 7 L1110 18 L1200 9 L1200 34 Z" fill="#22344e"></path></svg></div>
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" data-screen-label="Contact" style="background: #22344e; padding: 64px 40px 30px; display: flex; justify-content: center; scroll-margin-top: 60px; position: relative; overflow: hidden;">
+    
+    <div style="max-width: 760px; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; animation: fadeup linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
+        <span style="position: relative; display: block; width: 66px; height: 72px;"><img src="illustraties/brievenbus.png" alt="" onError="{{ imgHide }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; z-index: 2;"><svg width="66" height="72" viewBox="0 0 72 78" fill="none" stroke="#f7f1e1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Handgetekende brievenbus"><path d="M12 30 Q12 16 26 16 L50 16 Q62 16 62 30 L62 48 L12 48 Z"></path><path d="M50 16 Q40 16 40 30 L40 48" stroke-width="2"></path><rect x="46" y="26" width="10" height="3.5" rx="1.5" fill="#d98e86" stroke="none"></rect><path d="M8 30 L12 30 M12 22 L6 14 L18 16" stroke="#d98e86"></path><path d="M30 48 L30 74 M34 74 L26 74" stroke-width="2.2"></path><path d="M20 34 L30 34 M20 40 L28 40" stroke-width="1.8" opacity="0.7"></path></svg></span>
+        <h2 style="font: 700 44px Caveat, cursive; color: #f7f1e1; margin: 0;">Contact</h2>
+        <div style="font: 600 23px Caveat, cursive; color: #d98e86;">mijn mailbox staat open ↓</div>
+      </div>
+      <div style="font: 400 15.5px/1.7 Inter, sans-serif; color: rgba(247,241,225,0.85); margin: 0; max-width: 520px;"><div>Open voor freelance schrijfopdrachten, creatieve samenwerkingen, interviews en bijles.</div><div><br></div></div>
+      <div style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;">
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <a href="mailto:ashvin.kandiah.official@gmail.com" style="font: 600 15px Inter, sans-serif; color: #22344e; background: #f7f1e1; text-decoration: none; padding: 12px 22px; border-radius: 999px;" style-hover="background: #d98e86; color: #22344e;">ashvin.kandiah.official@gmail.com</a>
+          
+        </div>
+        <a href="https://www.linkedin.com/in/ashvinkandiah" target="_blank" rel="noopener" style="font: 600 15px Inter, sans-serif; color: #f7f1e1; border: 1.5px solid rgba(247,241,225,0.6); text-decoration: none; padding: 12px 22px; border-radius: 999px;" style-hover="border-color: #f7f1e1; background: rgba(247,241,225,0.1); color: #f7f1e1;">LinkedIn · @ashvinkandiah</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px; align-items: center;">
+        <div style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.6); letter-spacing: 0.5px;">mijn werk op:</div>
+        <div style="display: flex; gap: 22px; flex-wrap: wrap; justify-content: center;">
+          <a href="https://studenten.com" target="_blank" rel="noopener" style="font: 600 18px Caveat, cursive; color: rgba(247,241,225,0.75); text-decoration: none;" style-hover="color: #f7f1e1;">Studenten.com ✎</a>
+          <a href="https://www.scholieren.com" target="_blank" rel="noopener" style="font: 600 18px Caveat, cursive; color: rgba(247,241,225,0.75); text-decoration: none;" style-hover="color: #f7f1e1;">Scholieren.com ✎</a>
+          <a href="https://www.medischcontact.nl/actueel/laatste-nieuws/auteurs/ashvin-kandiah" target="_blank" rel="noopener" style="font: 600 18px Caveat, cursive; color: rgba(247,241,225,0.75); text-decoration: none;" style-hover="color: #f7f1e1;">Arts in Spe · Medisch Contact ✎</a>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 24px; margin-top: 10px; flex-wrap: wrap; justify-content: center;">
+        <div style="position: relative;" aria-hidden="true">
+          
+          
+        </div>
+        
+        <a href="#top" onClick="{{ goTop }}" style="font: 600 20px Caveat, cursive; color: #f7f1e1; border: 1.5px dashed rgba(247,241,225,0.5); border-radius: 999px; padding: 10px 20px; text-decoration: none;" style-hover="border-color: #f7f1e1; background: rgba(247,241,225,0.08); color: #f7f1e1;">terug naar boven ↑</a>
+      </div>
+      <div style="border-top: 1px solid rgba(247,241,225,0.2); width: 100%; margin-top: 16px; padding: 12px 0 4px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;">
+        <div style="font: 400 12.5px Inter, sans-serif; color: rgba(247,241,225,0.55);">© 2026 Ashvin Kandiah</div>
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+          <a href="#top" onClick="{{ goTop }}" style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.65); text-decoration: none;" style-hover="color: #f7f1e1;">home</a>
+          <a href="#schrijven" style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.65); text-decoration: none;" style-hover="color: #f7f1e1;">schrijven</a>
+          <a href="#lesgeven" style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.65); text-decoration: none;" style-hover="color: #f7f1e1;">lesgeven</a>
+          <a href="#geneeskunde" style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.65); text-decoration: none;" style-hover="color: #f7f1e1;">geneeskunde</a>
+          <a href="#fotografie" style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.65); text-decoration: none;" style-hover="color: #f7f1e1;">fotografie</a>
+          <a href="#design" style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.65); text-decoration: none;" style-hover="color: #f7f1e1;">design</a>
+          <a href="#contact" style="font: 600 15px Caveat, cursive; color: rgba(247,241,225,0.65); text-decoration: none;" style-hover="color: #f7f1e1;">contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;papier&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;crème&quot;, &quot;koel wit&quot;, &quot;warm zand&quot;], &quot;default&quot;: &quot;crème&quot;, &quot;section&quot;: &quot;Sfeer&quot;, &quot;tsType&quot;: &quot;string&quot; },
+  &quot;speelsheid&quot;: { &quot;editor&quot;: &quot;range&quot;, &quot;min&quot;: 0, &quot;max&quot;: 2, &quot;step&quot;: 0.25, &quot;default&quot;: 1, &quot;unit&quot;: &quot;×&quot;, &quot;section&quot;: &quot;Sfeer&quot;, &quot;tsType&quot;: &quot;number&quot; },
+  &quot;scrollPaspoort&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;section&quot;: &quot;Gedrag&quot;, &quot;tsType&quot;: &quot;boolean&quot; }
+}">
+class Component extends DCLogic {
+  state = { p: 0, cardsIn: false, hov: 0, active: '', showIntro: true, lb: null };
+
+  componentDidMount() {
+    this._reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this._introT = setTimeout(() => this.setState({ showIntro: false }), this._reduced ? 0 : 1900);
+    this._onKey = (e) => {
+      if (this.state.lb == null) return;
+      if (e.key === 'Escape') this.setState({ lb: null });
+      if (e.key === 'ArrowLeft') this.setState({ lb: (this.state.lb + 11) % 12 });
+      if (e.key === 'ArrowRight') this.setState({ lb: (this.state.lb + 1) % 12 });
+    };
+    window.addEventListener('keydown', this._onKey);
+    if (this._reduced) {
+      this.setState({ p: 1, cardsIn: true });
+      return;
+    }
+    this._onScroll = () => {
+      if (this._raf) return;
+      this._raf = requestAnimationFrame(() => {
+        this._raf = null;
+        const hero = document.getElementById('top');
+        if (hero) {
+          const rect = hero.getBoundingClientRect();
+          const total = rect.height - window.innerHeight;
+          const p = Math.min(1, Math.max(0, -rect.top / Math.max(1, total)));
+          if (Math.abs(p - this.state.p) > 0.002) this.setState({ p });
+        }
+        if (!this.state.cardsIn) {
+          const cards = document.getElementById('kaarten');
+          if (cards && cards.getBoundingClientRect().top < window.innerHeight * 0.82) {
+            this.setState({ cardsIn: true });
+          }
+        }
+        const ids = ['schrijven', 'lesgeven', 'geneeskunde', 'fotografie', 'design', 'contact'];
+        let active = '';
+        for (const id of ids) {
+          const el = document.getElementById(id);
+          if (el) {
+            const r = el.getBoundingClientRect();
+            if (r.top < window.innerHeight * 0.45 && r.bottom > window.innerHeight * 0.3) { active = id; }
+          }
+        }
+        if (active !== this.state.active) this.setState({ active });
+        const sp = Math.min(1, Math.max(0, window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)));
+        if (Math.abs(sp - (this.state.sp || 0)) > 0.004) this.setState({ sp });
+      });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    this._onScroll();
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+    window.removeEventListener('keydown', this._onKey);
+    if (this._raf) cancelAnimationFrame(this._raf);
+    clearTimeout(this._introT);
+  }
+
+  renderVals() {
+    const scrollPassport = this.props.scrollPaspoort ?? true;
+    const f = this.props.speelsheid ?? 1;
+    const papier = this.props.papier ?? 'crème';
+    const papers = {
+      'crème': { bg: '#faf6ec', bgAlt: '#f4eedd' },
+      'koel wit': { bg: '#f7f7f3', bgAlt: '#ecece3' },
+      'warm zand': { bg: '#f4ead8', bgAlt: '#ecdfc4' }
+    };
+    const pap = papers[papier] || papers['crème'];
+    const rot = (deg) => 'rotate(' + (deg * f).toFixed(2) + 'deg)';
+    const p = scrollPassport ? this.state.p : 1;
+    const open = Math.min(1, Math.max(0, (p - 0.05) / 0.5));
+    const eased = open < 0.5 ? 2 * open * open : 1 - Math.pow(-2 * open + 2, 2) / 2;
+    const angle = -179.5 * eased;
+    const stamp = (start) => {
+      const t = Math.min(1, Math.max(0, (p - start) / 0.08));
+      return { o: t, s: 1.8 - 0.8 * t };
+    };
+    const s1 = stamp(0.58), s2 = stamp(0.68), s3 = stamp(0.78), s4 = stamp(0.88);
+    const dealt = this.state.cardsIn;
+    const hov = this.state.hov;
+    const flip = (n) => hov === n ? 'rotateY(180deg)' : 'rotateY(0deg)';
+    const u = (id) => this.state.active === id ? '#b5443c' : 'transparent';
+    const caps = ['Rotterdam, Nederland', 'Kralingse Bos, Rotterdam', 'Oudenbosch, Noord-Brabant', 'Amsterdam, Nederland', 'Texel, Nederland', 'Ardennen, België', 'bijschrift volgt ✎', 'bijschrift volgt ✎', 'bijschrift volgt ✎', 'bijschrift volgt ✎', 'bijschrift volgt ✎', 'bijschrift volgt ✎'];
+    const imgHide = (e) => { e.target.style.display = 'none'; };
+    const coverImg = (src, alt) => React.createElement('img', { src, alt, onError: imgHide, style: { position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' } });
+    const fotos = caps.map((cap, i) => {
+      const src = 'fotos/foto-' + String(i + 1).padStart(2, '0') + '.jpg';
+      const alt = 'Fotowerk van Ashvin Kandiah — ' + cap;
+      return { src, cap, alt, img: coverImg(src, alt), open: () => this.setState({ lb: i }) };
+    });
+    const lb = this.state.lb;
+    return {
+      imgHide,
+      lbImg: lb != null ? coverImg(fotos[lb].src, fotos[lb].alt) : null,
+      fotos,
+      lbOpen: lb != null,
+      lbSrc: lb != null ? fotos[lb].src : '',
+      lbCap: lb != null ? fotos[lb].cap : '',
+      lbNum: lb != null ? (lb + 1) + ' / 12' : '',
+      lbClose: () => this.setState({ lb: null }),
+      lbStop: (e) => e.stopPropagation(),
+      lbPrev: (e) => { e.stopPropagation(); this.setState({ lb: (this.state.lb + 11) % 12 }); },
+      lbNext: (e) => { e.stopPropagation(); this.setState({ lb: (this.state.lb + 1) % 12 }); },
+      hovIn1: () => this.setState({ hov: 1 }),
+      hovIn2: () => this.setState({ hov: 2 }),
+      hovIn3: () => this.setState({ hov: 3 }),
+      hovIn4: () => this.setState({ hov: 4 }),
+      hovIn5: () => this.setState({ hov: 5 }),
+      hovOut: () => this.setState({ hov: 0 }),
+      flip1: flip(1), flip2: flip(2), flip3: flip(3), flip4: flip(4), flip5: flip(5),
+      uSchrijven: u('schrijven'), uLesgeven: u('lesgeven'), uGeneeskunde: u('geneeskunde'),
+      uFotografie: u('fotografie'), uDesign: u('design'), uContact: u('contact'),
+      showIntro: this.state.showIntro,
+      scrollPct: ((this.state.sp || 0) * 100).toFixed(1) + '%',
+      copyMail: () => {
+        try { navigator.clipboard.writeText('ashvin.kandiah.official@gmail.com'); } catch (e) {}
+        this.setState({ copied: true });
+        clearTimeout(this._copyT);
+        this._copyT = setTimeout(() => this.setState({ copied: false }), 1800);
+      },
+      copyLabel: this.state.copied ? 'gekopieerd! ✓' : 'kopieer ✎',
+      bg: pap.bg,
+      bgAlt: pap.bgAlt,
+      heroH: scrollPassport ? '210vh' : '104vh',
+      rotTag: rot(-2),
+      rotKop: rot(-1),
+      rotQuote1: rot(-1.5),
+      rotQuote2: rot(-1),
+      coverTransform: 'rotateY(' + angle.toFixed(2) + 'deg)',
+      scrollHintOpacity: (!scrollPassport || p > 0.08) ? 0 : 1,
+      st1o: s1.o, st1s: s1.s,
+      st2o: s2.o, st2s: s2.s,
+      st3o: s3.o, st3s: s3.s,
+      st4o: s4.o, st4s: s4.s,
+      cardsO: dealt ? 1 : 0,
+      card1T: dealt ? rot(-5) : 'translateY(70px) rotate(-14deg)',
+      card2T: dealt ? rot(3) : 'translateY(70px) rotate(-10deg)',
+      card3T: dealt ? rot(-1) + ' translateY(-10px)' : 'translateY(70px) rotate(-8deg)',
+      card4T: dealt ? rot(4) : 'translateY(70px) rotate(10deg)',
+      card5T: dealt ? rot(-3) : 'translateY(70px) rotate(14deg)',
+      goTop: (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: this._reduced ? 'auto' : 'smooth' }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

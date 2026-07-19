@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#22344e"></rect><text x="50" y="62" font-family="cursive" font-size="30" fill="#f7f1e1" text-anchor="middle">?!</text></svg></template>
+<title>Handleiding — website van Ashvin Kandiah</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+html, body { margin: 0; padding: 0; background: #faf6ec; }
+a { color: #1f3a5f; } a:hover { color: #b5443c; }
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif; color: #2c3a4d; background: #faf6ec; min-height: 100vh; padding: 40px 20px 80px; box-sizing: border-box;">
+  <div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 34px;">
+
+    <header style="display: flex; flex-direction: column; gap: 8px; border-bottom: 2px solid rgba(31,58,95,0.2); padding-bottom: 20px;">
+      <div style="font: 700 48px Caveat, cursive; color: #1f3a5f;">Handleiding: jouw website online zetten &amp; beheren</div>
+      <div style="font: 400 16px/1.6 Inter, sans-serif;">Alles wat je nodig hebt staat in de map <b>deploy</b>. Upload die map naar GitHub en je site staat live. Foto's en illustraties vervang je door simpelweg een bestand met <b>exact dezelfde naam</b> te overschrijven — de site pakt het nieuwe bestand automatisch op.</div>
+      <div style="font: 600 20px Caveat, cursive; color: #b5443c;"><a href="index.html" style="color: #b5443c;">→ bekijk de website</a></div>
+    </header>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <h2 style="font: 700 34px Caveat, cursive; color: #b5443c; margin: 0;">1 · Wat zit er in de map?</h2>
+      <pre style="font: 500 13.5px/1.8 'Courier New', monospace; background: #fdfaf1; border: 1.5px solid rgba(31,58,95,0.3); border-radius: 10px; padding: 16px 20px; margin: 0; overflow-x: auto;">deploy/
+├── index.html          ← de website zelf
+├── 404.html            ← "pagina niet gevonden"-pagina
+├── handleiding.html    ← deze handleiding
+├── support.js          ← techniek (niet aankomen)
+├── logo.png            ← jouw logo (linksboven in de menubalk)
+├── og-image.png        ← voorbeeldafbeelding bij delen op social media
+├── fotos/              ← alle foto's — vervang ze door je eigen foto's
+└── illustraties/       ← alle tekeningen — vervangbaar, zelfde truc</pre>
+      <div style="font: 400 15px/1.6 Inter, sans-serif;">⚠ Verander nooit de <b>namen</b> van bestanden of mappen — alleen de <b>inhoud</b>. Namen zijn hoofdlettergevoelig: <span style="font-family: 'Courier New', monospace;">foto-01.jpg</span> werkt, <span style="font-family: 'Courier New', monospace;">Foto-01.JPG</span> niet.</div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <h2 style="font: 700 34px Caveat, cursive; color: #5a7d5a; margin: 0;">2 · Uploaden naar GitHub (eenmalig)</h2>
+      <ol style="font: 400 15.5px/1.9 Inter, sans-serif; margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px;">
+        <li>Maak een gratis account op <a href="https://github.com" target="_blank" rel="noopener">github.com</a>.</li>
+        <li>Klik rechtsboven op <b>+</b> → <b>New repository</b>. Geef hem een naam (bijv. <span style="font-family: 'Courier New', monospace;">portfolio</span>), kies <b>Public</b> en klik <b>Create repository</b>.</li>
+        <li>Klik op de link <b>"uploading an existing file"</b> (of <b>Add file → Upload files</b>).</li>
+        <li>Open de map <b>deploy</b> op je computer, selecteer <b>alle inhoud</b> (dus de bestanden én de mappen fotos/ en illustraties/ — niet de deploy-map zelf) en sleep alles het uploadvenster in.</li>
+        <li>Klik onderaan op <b>Commit changes</b> en wacht tot de upload klaar is.</li>
+        <li>Ga naar <b>Settings → Pages</b>. Kies bij "Source": <b>Deploy from a branch</b>, branch <b>main</b>, map <b>/ (root)</b>, en klik <b>Save</b>.</li>
+        <li>Na ±1 minuut staat je site live op <span style="font-family: 'Courier New', monospace;">https://jouwnaam.github.io/portfolio/</span> (de link verschijnt bovenaan de Pages-pagina).</li>
+      </ol>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <h2 style="font: 700 34px Caveat, cursive; color: #1f3a5f; margin: 0;">3 · Eigen domeinnaam koppelen</h2>
+      <ol style="font: 400 15.5px/1.9 Inter, sans-serif; margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px;">
+        <li>Ga in je repository naar <b>Settings → Pages → Custom domain</b>, vul je domein in (bijv. <span style="font-family: 'Courier New', monospace;">ashvinkandiah.nl</span>) en klik <b>Save</b>.</li>
+        <li>Log in bij je domeinregistrar (waar je het domein kocht) en stel de DNS in:<br>
+          — <b>A-records</b> voor het hoofddomein, wijzend naar: <span style="font-family: 'Courier New', monospace;">185.199.108.153</span>, <span style="font-family: 'Courier New', monospace;">185.199.109.153</span>, <span style="font-family: 'Courier New', monospace;">185.199.110.153</span> en <span style="font-family: 'Courier New', monospace;">185.199.111.153</span><br>
+          — een <b>CNAME-record</b> voor <span style="font-family: 'Courier New', monospace;">www</span>, wijzend naar <span style="font-family: 'Courier New', monospace;">jouwnaam.github.io</span></li>
+        <li>Wacht tot de DNS is doorgevoerd (paar minuten tot enkele uren) en vink dan in GitHub <b>Enforce HTTPS</b> aan.</li>
+      </ol>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <h2 style="font: 700 34px Caveat, cursive; color: #b5443c; margin: 0;">4 · Foto's vervangen</h2>
+      <div style="font: 400 15px/1.6 Inter, sans-serif;">Alle foto's staan in de map <b>fotos/</b>. Vervang een bestand door je eigen foto met exact dezelfde naam. JPG-formaat, en houd de verhouding aan voor het mooiste resultaat.</div>
+      <div style="display: grid; grid-template-columns: 200px 1fr 150px; font: 400 14px/1.6 Inter, sans-serif; border: 1.5px solid rgba(31,58,95,0.3); border-radius: 10px; overflow: hidden; background: #fdfaf1;">
+        <div style="display: contents; font-weight: 700; color: #1f3a5f;"><div style="padding: 10px 14px; background: rgba(31,58,95,0.07);">bestand</div><div style="padding: 10px 14px; background: rgba(31,58,95,0.07);">waar op de site</div><div style="padding: 10px 14px; background: rgba(31,58,95,0.07);">formaat</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace;">pasfoto.jpg</div><div style="padding: 8px 14px;">pasfoto in het paspoort (bovenaan)</div><div style="padding: 8px 14px;">staand, min. 400×500</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace; background: rgba(31,58,95,0.03);">polaroid.jpg</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">polaroid bij "Over mij"</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">staand 4:5, min. 600×730</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace;">erasmus-mc.jpg</div><div style="padding: 8px 14px;">foto bij sectie Geneeskunde</div><div style="padding: 8px 14px;">liggend 3:2, min. 700×450</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace; background: rgba(31,58,95,0.03);">foto-01.jpg t/m foto-12.jpg</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">de 12 foto's op de filmrol (Fotografie)</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">staand 4:5, min. 800×1000</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace;">design-01.jpg t/m design-03.jpg</div><div style="padding: 8px 14px;">de 3 projectkaarten bij Design</div><div style="padding: 8px 14px;">liggend 4:3, min. 800×600</div></div>
+      </div>
+      <div style="font: 400 15px/1.6 Inter, sans-serif;">Daarnaast in de hoofdmap: <span style="font-family: 'Courier New', monospace;">logo.png</span> (vierkant, min. 128×128, transparante achtergrond) en <span style="font-family: 'Courier New', monospace;">og-image.png</span> (1200×630 — de afbeelding die verschijnt als iemand je link deelt op social media of WhatsApp).</div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <h2 style="font: 700 34px Caveat, cursive; color: #5a7d5a; margin: 0;">5 · Illustraties vervangen</h2>
+      <div style="font: 400 15px/1.6 Inter, sans-serif;">De huidige tekeningen staan als PNG in de map <b>illustraties/</b> — dit zijn de exacte bestanden die de site toont. Vervang er één door je eigen ontwerp met dezelfde naam. Verwijder je een bestand, dan valt de site automatisch terug op de ingebouwde tekening — er gaat dus nooit iets kapot.</div>
+      <div style="display: grid; grid-template-columns: 290px 1fr 130px; font: 400 14px/1.6 Inter, sans-serif; border: 1.5px solid rgba(31,58,95,0.3); border-radius: 10px; overflow: hidden; background: #fdfaf1;">
+        <div style="display: contents; font-weight: 700; color: #1f3a5f;"><div style="padding: 10px 14px; background: rgba(31,58,95,0.07);">bestand</div><div style="padding: 10px 14px; background: rgba(31,58,95,0.07);">waar op de site</div><div style="padding: 10px 14px; background: rgba(31,58,95,0.07);">formaat</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace;">kaart-schrijven-voorkant.png<br>kaart-lesgeven-voorkant.png<br>kaart-geneeskunde-voorkant.png<br>kaart-fotografie-voorkant.png<br>kaart-design-voorkant.png</div><div style="padding: 8px 14px;">voorkanten van de 5 speelkaarten. Het kaartrandje blijft altijd staan; jouw afbeelding vult de kaart.</div><div style="padding: 8px 14px;">608×856 px</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace; background: rgba(31,58,95,0.03);">kaart-schrijven-achterkant.png<br>kaart-lesgeven-achterkant.png<br>kaart-geneeskunde-achterkant.png<br>kaart-fotografie-achterkant.png<br>kaart-design-achterkant.png</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">achterkanten (zichtbaar als je met de muis over een kaart gaat)</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">608×856 px</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace;">whiteboard.png</div><div style="padding: 8px 14px;">het schoolbord bij Lesgeven (het houten lijstje blijft staan)</div><div style="padding: 8px 14px;">1260×618 px</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace; background: rgba(31,58,95,0.03);">typmachine.png</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">de typmachine bij Schrijven</div><div style="padding: 8px 14px; background: rgba(31,58,95,0.03);">680×512, transparant</div></div>
+        <div style="display: contents;"><div style="padding: 8px 14px; font-family: 'Courier New', monospace;">brievenbus.png</div><div style="padding: 8px 14px;">de brievenbus boven "Contact" (donkerblauwe achtergrond — gebruik lichte lijnen)</div><div style="padding: 8px 14px;">264×288, transparant</div></div>
+      </div>
+      <div style="font: 400 15px/1.6 Inter, sans-serif;">Tip: het formaat hoeft niet exact — houd de <b>verhouding</b> aan, dan wordt de afbeelding netjes passend geschaald.</div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <h2 style="font: 700 34px Caveat, cursive; color: #1f3a5f; margin: 0;">6 · Een bestand vervangen op GitHub</h2>
+      <ol style="font: 400 15.5px/1.9 Inter, sans-serif; margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px;">
+        <li>Hernoem op je computer je nieuwe foto/afbeelding naar <b>exact de naam</b> van het bestand dat je wilt vervangen (bijv. <span style="font-family: 'Courier New', monospace;">foto-03.jpg</span>).</li>
+        <li>Open je repository op GitHub en klik op de juiste map (bijv. <b>fotos</b>).</li>
+        <li>Klik op <b>Add file → Upload files</b>, sleep het nieuwe bestand erin en klik <b>Commit changes</b>. Een bestand met dezelfde naam wordt automatisch overschreven.</li>
+        <li>Na ±1 minuut staat de nieuwe versie op je site. Zie je hem niet? Ververs hard met <b>Ctrl+Shift+R</b> (Mac: <b>Cmd+Shift+R</b>).</li>
+      </ol>
+      <div style="font: 600 22px Caveat, cursive; color: #5a7d5a;">dat is alles — veel plezier met je site! ✎</div>
+    </section>
+
+  </div>
+</div>
+</x-dc>
+</body>
+</html>
